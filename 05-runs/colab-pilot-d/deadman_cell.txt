@@ -1,0 +1,24 @@
+# REQUIRED STEP. Run this cell in the notebook kernel immediately after the pilot cell (the runner warns at 120 s and records
+# deadman_armed in run.json if it is missing). It attempts runtime unassignment even if no collector is attached,
+# BUT runtime.unassign() is relayed through the connected notebook frontend (Chrome tab), so it is not independent of the
+# operator machine. The local timer (plan 3.5) is independent of the kernel but still needs the awake Mac/deletion transport.
+# Data not copied by then is lost. REQUIRED: arming this cell is now a mandatory checklist step (pilot a overran by 14 minutes without it).
+import json, threading, time, datetime
+def _now(): return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
+def _up():
+    try: return float(open('/proc/uptime').read().split()[0])
+    except Exception: return None
+_rec = {'armed_utc': _now(), 'cap_s': 3300, 'runtime_uptime_s_at_arming': _up(), 'unassign_utc': None, 'unassign_error': None}
+def _save(): open('/content/deadman_armed.json', 'w').write(json.dumps(_rec))
+def _deadman(sec=3300):
+    time.sleep(sec)
+    _rec['unassign_utc'] = _now(); _save()
+    try:
+        from google.colab import runtime
+        runtime.unassign()
+    except Exception as e:
+        _rec['unassign_error'] = str(e); _save()
+        print('deadman could not unassign:', e)
+_save()
+threading.Thread(target=_deadman, daemon=True).start()
+print('deadman armed at', _rec['armed_utc'], 'for 3300 s; runtime uptime at arming', _rec['runtime_uptime_s_at_arming'])

@@ -1,0 +1,8 @@
+{
+  "proposal_only": true,
+  "reviewed_inputs_sha256": "a01ea83b29b948bbd502f81933183f787359f4319333979ee75166ac1fd6a616",
+  "artifacts": {
+    "experiment.zip": "f656786e026eb8ec40ab10284e5701829c95348030210cd787d01b03d4900c60",
+    "kernel.py": "2942ad8442e9ca8cb796e7e0f669dea84d9f55bdad76c335ec952c18f837a8c9"
+  }
+}

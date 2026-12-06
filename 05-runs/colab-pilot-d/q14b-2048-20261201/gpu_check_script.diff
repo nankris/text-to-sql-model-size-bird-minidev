@@ -1,0 +1,22 @@
+567a568,574
+>             if self.B.get("require_gpu", True):
+>                 chk = self.gpu_execution_check()
+>                 res["gpu_check"] = chk
+>                 if not chk["passed"]:
+>                     # Fail fast: no request is made, the finally block below kills the server, pilot_verdict reads "dropped" as FAIL.
+>                     res["dropped"] = "gpu execution check failed: memory.used is 0 or unreadable after load, no model request was made"
+>                     return res
+671a679,691
+> 
+>     def gpu_execution_check(self, poll_s=5.0):
+>         """After load and before the first request: allocated GPU memory.used must read above 0 MiB (retry up to poll_s for a late driver
+>         report). An unreadable nvidia-smi fails. The readings go into run.json under the model's gpu_check."""
+>         begin = time.time()
+>         readings = []
+>         while True:
+>             v = self.gpu_mem_used()
+>             readings.append(v)
+>             if (v or 0) > 0 or time.time() - begin >= poll_s:
+>                 break
+>             time.sleep(1)
+>         return {"passed": (v or 0) > 0, "memory_used_mib": v, "readings": readings, "elapsed_s": round(time.time() - begin, 1)}

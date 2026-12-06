@@ -1,0 +1,1171 @@
+{
+  "generated_at": "2026-12-03T03:38:41.005399+00:00",
+  "status": "final: all seven main scoring runs plus registered P1/P2 outputs",
+  "independent_verification": "see 07-verification/verification.md",
+  "bootstrap_B": 10000,
+  "bootstrap_seed": 0,
+  "claims": [
+    {
+      "id": "q7b_d1_n",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "q7b_d1_correct",
+      "value": 7,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "q7b_d1_ex_pct",
+      "value": 7.0,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        3.4319261067272677,
+        13.7495147390735
+      ]
+    },
+    {
+      "id": "q7b_d1_valid_sql",
+      "value": 78,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        78.0
+      ]
+    },
+    {
+      "id": "q7b_d1_finish_length",
+      "value": 0,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "q14b_d1_n",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "q14b_d1_correct",
+      "value": 12,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "q14b_d1_ex_pct",
+      "value": 12.0,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        6.999406437019489,
+        19.81209942671142
+      ]
+    },
+    {
+      "id": "q14b_d1_valid_sql",
+      "value": 84,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        84.0
+      ]
+    },
+    {
+      "id": "q14b_d1_finish_length",
+      "value": 0,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "ge4b_d1_n",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "ge4b_d1_correct",
+      "value": 21,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "ge4b_d1_ex_pct",
+      "value": 21.0,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        14.165654061915301,
+        29.979968834089867
+      ]
+    },
+    {
+      "id": "ge4b_d1_valid_sql",
+      "value": 86,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        86.0
+      ]
+    },
+    {
+      "id": "ge4b_d1_finish_length",
+      "value": 0,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "g12b_d1_n",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "g12b_d1_correct",
+      "value": 20,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "g12b_d1_ex_pct",
+      "value": 20.0,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        13.33669333310325,
+        28.88291655931589
+      ]
+    },
+    {
+      "id": "g12b_d1_valid_sql",
+      "value": 89,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        89.0
+      ]
+    },
+    {
+      "id": "g12b_d1_finish_length",
+      "value": 2,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "q7b_d3_n",
+      "value": 150,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "q7b_d3_correct",
+      "value": 65,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "q7b_d3_ex_pct",
+      "value": 43.333333333333336,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        35.667590320996055,
+        51.33201293724496
+      ]
+    },
+    {
+      "id": "q7b_d3_valid_sql",
+      "value": 125,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        83.33333333333333
+      ]
+    },
+    {
+      "id": "q7b_d3_finish_length",
+      "value": 0,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "q14b_d3_n",
+      "value": 150,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "q14b_d3_correct",
+      "value": 73,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "q14b_d3_ex_pct",
+      "value": 48.666666666666664,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        40.80171192238753,
+        56.598208729260676
+      ]
+    },
+    {
+      "id": "q14b_d3_valid_sql",
+      "value": 138,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        92.0
+      ]
+    },
+    {
+      "id": "q14b_d3_finish_length",
+      "value": 0,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "g12b_d3_n",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "count of scored.jsonl rows"
+    },
+    {
+      "id": "g12b_d3_correct",
+      "value": 57,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "sum of correct"
+    },
+    {
+      "id": "g12b_d3_ex_pct",
+      "value": 57.0,
+      "unit": "percent",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "100*correct/n, Wilson 95",
+      "ci": [
+        47.215389549212304,
+        66.26670147588987
+      ]
+    },
+    {
+      "id": "g12b_d3_valid_sql",
+      "value": 97,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "count exec_status == ok",
+      "extra_values": [
+        97.0
+      ]
+    },
+    {
+      "id": "g12b_d3_finish_length",
+      "value": 0,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "count finish == length"
+    },
+    {
+      "id": "d3_shared_n",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "05-runs (three D3 scored.jsonl)"
+      ],
+      "locator": "intersection of question_id"
+    },
+    {
+      "id": "q7b_d3_shared_correct",
+      "value": 51,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "correct on shared ids",
+      "ci": [
+        41.34801193402717,
+        60.578001069558866
+      ],
+      "extra_values": [
+        51.0
+      ]
+    },
+    {
+      "id": "q7b_d3_shared_valid_sql",
+      "value": 85,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "exec ok on shared ids"
+    },
+    {
+      "id": "q14b_d3_shared_correct",
+      "value": 50,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "correct on shared ids",
+      "ci": [
+        40.38315303659956,
+        59.61684696340044
+      ],
+      "extra_values": [
+        50.0
+      ]
+    },
+    {
+      "id": "q14b_d3_shared_valid_sql",
+      "value": 91,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "exec ok on shared ids"
+    },
+    {
+      "id": "g12b_d3_shared_correct",
+      "value": 57,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "correct on shared ids",
+      "ci": [
+        47.215389549212304,
+        66.26670147588987
+      ],
+      "extra_values": [
+        57.0
+      ]
+    },
+    {
+      "id": "g12b_d3_shared_valid_sql",
+      "value": 97,
+      "unit": "count",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100"
+      ],
+      "locator": "exec ok on shared ids"
+    },
+    {
+      "id": "d3_qwen_only_n",
+      "value": 50,
+      "unit": "count",
+      "runs": [
+        "05-runs"
+      ],
+      "locator": "q7b ids not run by g12b"
+    },
+    {
+      "id": "d3_qwen_only_q7b_correct",
+      "value": 14,
+      "unit": "count",
+      "runs": [
+        "05-runs"
+      ],
+      "locator": "q7b correct on ids g12b did not run"
+    },
+    {
+      "id": "d3_qwen_only_q14b_correct",
+      "value": 23,
+      "unit": "count",
+      "runs": [
+        "05-runs"
+      ],
+      "locator": "q14b correct on ids g12b did not run"
+    },
+    {
+      "id": "P1_d3_diff",
+      "value": 5.333333333333333,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150",
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "paired q14b minus q7b, wider of item and cluster bootstrap B=10000 seed 0, level 97.5",
+      "ci": [
+        -3.571428571428571,
+        14.000000000000002
+      ],
+      "extra_values": [
+        -3.3333333333333335,
+        14.000000000000002,
+        -3.571428571428571,
+        13.47517730496454,
+        20.0,
+        12.0,
+        150.0
+      ]
+    },
+    {
+      "id": "P1_d3_outcome_INCONCLUSIVE",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150",
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "registered outcome label INCONCLUSIVE"
+    },
+    {
+      "id": "P2_d3_diff",
+      "value": 7.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100",
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "paired g12b minus q14b, wider of item and cluster bootstrap B=10000 seed 0, level 97.5",
+      "ci": [
+        -3.0,
+        17.0
+      ],
+      "extra_values": [
+        -3.0,
+        17.0,
+        0.0,
+        16.27906976744186,
+        14.0,
+        7.0,
+        100.0
+      ]
+    },
+    {
+      "id": "P2_d3_outcome_INCONCLUSIVE",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100",
+        "05-runs/20261203-062025-descriptive_main_scoring-s0-q14b-d3-150"
+      ],
+      "locator": "registered outcome label INCONCLUSIVE"
+    },
+    {
+      "id": "P1_d1_diff",
+      "value": 5.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100",
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "paired q14b minus q7b, wider of item and cluster bootstrap B=10000 seed 0, level 97.5",
+      "ci": [
+        -1.0,
+        11.0
+      ],
+      "extra_values": [
+        -1.0,
+        11.0,
+        0.9174311926605505,
+        10.588235294117647,
+        6.0,
+        1.0,
+        100.0
+      ]
+    },
+    {
+      "id": "P1_d1_outcome_INCONCLUSIVE",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100",
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "registered outcome label INCONCLUSIVE"
+    },
+    {
+      "id": "P2_d1_diff",
+      "value": 8.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100",
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "paired g12b minus q14b, wider of item and cluster bootstrap B=10000 seed 0, level 97.5",
+      "ci": [
+        0.0,
+        16.0
+      ],
+      "extra_values": [
+        0.0,
+        16.0,
+        2.9702970297029703,
+        13.684210526315791,
+        11.0,
+        3.0,
+        100.0
+      ]
+    },
+    {
+      "id": "P2_d1_outcome_INCONCLUSIVE",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100",
+        "05-runs/20261203-005812-descriptive_main_scoring-s0-q14b-d1-100"
+      ],
+      "locator": "registered outcome label INCONCLUSIVE"
+    },
+    {
+      "id": "S_g12b_q7b_d3_diff",
+      "value": 6.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100",
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "paired g12b minus q7b, wider of item and cluster bootstrap B=10000 seed 0, level 95",
+      "ci": [
+        -4.672897196261682,
+        17.045454545454543
+      ],
+      "extra_values": [
+        -3.0,
+        15.0,
+        -4.672897196261682,
+        17.045454545454543,
+        14.0,
+        8.0,
+        100.0
+      ]
+    },
+    {
+      "id": "S_g12b_q7b_d3_outcome_INCONCLUSIVE",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-070914-descriptive_main_scoring-s0-g12b-d3-100",
+        "05-runs/20261203-050602-descriptive_main_scoring-s0-q7b-d3-150"
+      ],
+      "locator": "registered outcome label INCONCLUSIVE"
+    },
+    {
+      "id": "S_ge4b_q7b_d1_diff",
+      "value": 14.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100",
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "paired ge4b minus q7b, wider of item and cluster bootstrap B=10000 seed 0, level 95",
+      "ci": [
+        6.0,
+        22.033898305084744
+      ],
+      "extra_values": [
+        6.0,
+        22.0,
+        6.493506493506493,
+        22.033898305084744,
+        16.0,
+        2.0,
+        100.0
+      ]
+    },
+    {
+      "id": "S_ge4b_q7b_d1_outcome_BETTER",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100",
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "registered outcome label BETTER"
+    },
+    {
+      "id": "S_g12b_q7b_d1_diff",
+      "value": 13.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100",
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "paired g12b minus q7b, wider of item and cluster bootstrap B=10000 seed 0, level 95",
+      "ci": [
+        6.0,
+        20.0
+      ],
+      "extra_values": [
+        6.0,
+        20.0,
+        7.6923076923076925,
+        19.318181818181817,
+        14.0,
+        1.0,
+        100.0
+      ]
+    },
+    {
+      "id": "S_g12b_q7b_d1_outcome_BETTER",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100",
+        "05-runs/20261203-005759-descriptive_main_scoring-s0-q7b-d1-100"
+      ],
+      "locator": "registered outcome label BETTER"
+    },
+    {
+      "id": "S_g12b_ge4b_d1_diff",
+      "value": -1.0,
+      "unit": "percentage points",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100",
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "paired g12b minus ge4b, wider of item and cluster bootstrap B=10000 seed 0, level 95",
+      "ci": [
+        -9.0,
+        7.000000000000001
+      ],
+      "extra_values": [
+        -9.0,
+        7.000000000000001,
+        -8.791208791208792,
+        6.730769230769231,
+        8.0,
+        9.0,
+        100.0
+      ]
+    },
+    {
+      "id": "S_g12b_ge4b_d1_outcome_INCONCLUSIVE",
+      "value": 1,
+      "unit": "label",
+      "runs": [
+        "05-runs/20261203-041316-descriptive_main_scoring-s0-g12b-d1-100",
+        "05-runs/20261202-122747-descriptive_main_scoring-s0-ge4b-d1-100"
+      ],
+      "locator": "registered outcome label INCONCLUSIVE"
+    },
+    {
+      "id": "d1_n100_simple",
+      "value": 1,
+      "unit": "count",
+      "runs": [
+        "d1_n100"
+      ],
+      "locator": "difficulty count simple"
+    },
+    {
+      "id": "d1_n100_moderate",
+      "value": 7,
+      "unit": "count",
+      "runs": [
+        "d1_n100"
+      ],
+      "locator": "difficulty count moderate"
+    },
+    {
+      "id": "d1_n100_challenging",
+      "value": 92,
+      "unit": "count",
+      "runs": [
+        "d1_n100"
+      ],
+      "locator": "difficulty count challenging"
+    },
+    {
+      "id": "d3_qwen_150_simple",
+      "value": 46,
+      "unit": "count",
+      "runs": [
+        "d3_qwen_150"
+      ],
+      "locator": "difficulty count simple"
+    },
+    {
+      "id": "d3_qwen_150_moderate",
+      "value": 74,
+      "unit": "count",
+      "runs": [
+        "d3_qwen_150"
+      ],
+      "locator": "difficulty count moderate"
+    },
+    {
+      "id": "d3_qwen_150_challenging",
+      "value": 30,
+      "unit": "count",
+      "runs": [
+        "d3_qwen_150"
+      ],
+      "locator": "difficulty count challenging"
+    },
+    {
+      "id": "d3_g12b_100_simple",
+      "value": 31,
+      "unit": "count",
+      "runs": [
+        "d3_g12b_100"
+      ],
+      "locator": "difficulty count simple"
+    },
+    {
+      "id": "d3_g12b_100_moderate",
+      "value": 51,
+      "unit": "count",
+      "runs": [
+        "d3_g12b_100"
+      ],
+      "locator": "difficulty count moderate"
+    },
+    {
+      "id": "d3_g12b_100_challenging",
+      "value": 18,
+      "unit": "count",
+      "runs": [
+        "d3_g12b_100"
+      ],
+      "locator": "difficulty count challenging"
+    },
+    {
+      "id": "d3_registered_200_simple",
+      "value": 59,
+      "unit": "count",
+      "runs": [
+        "d3_registered_200"
+      ],
+      "locator": "difficulty count simple"
+    },
+    {
+      "id": "d3_registered_200_moderate",
+      "value": 100,
+      "unit": "count",
+      "runs": [
+        "d3_registered_200"
+      ],
+      "locator": "difficulty count moderate"
+    },
+    {
+      "id": "d3_registered_200_challenging",
+      "value": 41,
+      "unit": "count",
+      "runs": [
+        "d3_registered_200"
+      ],
+      "locator": "difficulty count challenging"
+    },
+    {
+      "id": "d1_full_challenging",
+      "value": 460,
+      "unit": "count",
+      "runs": [
+        "data/data__mini_dev_sqlite.jsonl"
+      ],
+      "locator": "challenging count of 500"
+    },
+    {
+      "id": "d1_full_n",
+      "value": 500,
+      "unit": "count",
+      "runs": [
+        "data/data__mini_dev_sqlite.jsonl"
+      ],
+      "locator": "rows"
+    },
+    {
+      "id": "main_000_max_new_tokens",
+      "value": 4096,
+      "unit": "count",
+      "runs": [
+        "data/out/main_000/run.json"
+      ],
+      "locator": "metrics.max_new_tokens",
+      "extra_values": [
+        12288.0
+      ]
+    },
+    {
+      "id": "main_001_max_new_tokens",
+      "value": 2048,
+      "unit": "count",
+      "runs": [
+        "data/out/main_001/exp2/05-runs/20261202-191031-full-s0-main_001/run.json"
+      ],
+      "locator": "metrics.max_new_tokens",
+      "extra_values": [
+        8192.0
+      ]
+    },
+    {
+      "id": "main_003_max_new_tokens",
+      "value": 2048,
+      "unit": "count",
+      "runs": [
+        "data/out/main_003/exp2/05-runs/20261203-031919-full-s0-main_003/run.json"
+      ],
+      "locator": "metrics.max_new_tokens",
+      "extra_values": [
+        8192.0
+      ]
+    },
+    {
+      "id": "main_004_max_new_tokens",
+      "value": 2048,
+      "unit": "count",
+      "runs": [
+        "data/out/main_004/exp2/05-runs/20261203-041646-full-s0-main_004/run.json"
+      ],
+      "locator": "metrics.max_new_tokens",
+      "extra_values": [
+        8192.0
+      ]
+    },
+    {
+      "id": "main_005_max_new_tokens",
+      "value": 2048,
+      "unit": "count",
+      "runs": [
+        "data/out/main_005/exp2/05-runs/20261203-051135-full-s0-main_005/run.json"
+      ],
+      "locator": "metrics.max_new_tokens",
+      "extra_values": [
+        8192.0
+      ]
+    },
+    {
+      "id": "main_006_max_new_tokens",
+      "value": 2048,
+      "unit": "count",
+      "runs": [
+        "data/out/main_006/exp2/05-runs/20261203-062137-full-s0-main_006/run.json"
+      ],
+      "locator": "metrics.max_new_tokens",
+      "extra_values": [
+        8192.0
+      ]
+    },
+    {
+      "id": "registered_d1_n",
+      "value": 500,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "03-plan/preregistration.md D1 500 questions"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_d3_n",
+      "value": 200,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "03-plan/preregistration.md D3 200 questions"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_output_cap",
+      "value": 1024,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "03-plan/preregistration.md Max new tokens 1024"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_floor_q7b_pct",
+      "value": 10,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration floor rule"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_floor_q14b_pct",
+      "value": 15,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration floor rule"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_equiv_margin_pp",
+      "value": 6,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration outcome rule"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_better_margin_pp",
+      "value": 5,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration outcome rule"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_cap_cu",
+      "value": 20,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration Colab hard cap"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "colab_cu_total",
+      "value": 27.01,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "03-plan/preregistration.md Deviation 12 section 3, 05-runs/colab-cu-ledger-20261201.md"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "colab_cu_own",
+      "value": 6.47,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "Deviation 12 section 3"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "colab_cu_gap_a",
+      "value": 18.02,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "Deviation 12 section 3"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "colab_cu_gap_b",
+      "value": 2.52,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "Deviation 12 section 3"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "pilot_ge4b_cut_at_1024",
+      "value": 22,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "Deviation 12 section 2, 22 of 40 pilot replies stopped at 1024"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "pilot_n",
+      "value": 40,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "Deviation 12 section 2"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "file_gb_q7b",
+      "value": 4.68,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration Quantization parity"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "file_gb_ge4b",
+      "value": 4.98,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "preregistration Quantization parity"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "registered_ids_q3b_q15b",
+      "value": 2,
+      "unit": "registered or ledger constant",
+      "runs": [
+        "Deviation 11, two dropped models"
+      ],
+      "locator": "document value, not recomputed"
+    },
+    {
+      "id": "omnisql_q7b_bird_dev",
+      "value": 50.9,
+      "unit": "percent",
+      "runs": [
+        "02-literature/sources.csv S6"
+      ],
+      "locator": "Qwen2.5-Coder-7B-Instruct greedy BIRD dev, cited"
+    },
+    {
+      "id": "omnisql_q14b_bird_dev",
+      "value": 61.5,
+      "unit": "percent",
+      "runs": [
+        "02-literature/sources.csv S6"
+      ],
+      "locator": "Qwen2.5-Coder-14B-Instruct greedy BIRD dev, cited"
+    },
+    {
+      "id": "omnisql_gap_pp",
+      "value": 10.6,
+      "unit": "percentage points",
+      "runs": [
+        "02-literature/sources.csv S6"
+      ],
+      "locator": "61.5 minus 50.9, derived from cited numbers"
+    },
+    {
+      "id": "interval_level_primary",
+      "value": 97.5,
+      "unit": "percent",
+      "runs": [
+        "03-plan/preregistration.md"
+      ],
+      "locator": "P1 and P2 use 97.5% intervals"
+    },
+    {
+      "id": "interval_level_secondary",
+      "value": 95,
+      "unit": "percent",
+      "runs": [
+        "03-plan/preregistration.md"
+      ],
+      "locator": "secondary comparisons and Wilson use 95%"
+    },
+    {
+      "id": "gemma_family_version",
+      "value": 4,
+      "unit": "label",
+      "runs": [
+        "model name"
+      ],
+      "locator": "Gemma 4 is the model family name, not a measurement"
+    },
+    {
+      "id": "bootstrap_resamples",
+      "value": 10000,
+      "unit": "count",
+      "runs": [
+        "06-analysis/export_final_claims.py"
+      ],
+      "locator": "B"
+    },
+    {
+      "id": "registered_bootstrap_resamples",
+      "value": 10000,
+      "unit": "count",
+      "runs": [
+        "03-plan/preregistration.md"
+      ],
+      "locator": "Analysis plan B = 10000"
+    }
+  ]
+}

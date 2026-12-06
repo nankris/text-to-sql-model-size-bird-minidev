@@ -1,0 +1,3 @@
+Descriptive paired comparison, D3, one seed, bootstrap B=5000 over items (seed 0). Not a registered primary test; no size monotonicity claim.
+EX: q7b 65/150, q14b 73/150
+q14b - q7b (n=150): diff +0.053 CI95 [-0.020,+0.133] discordant q14b only 20, q7b only 12

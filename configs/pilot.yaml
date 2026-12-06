@@ -1,0 +1,15 @@
+# Pilot config (Mac CPU part needs no approval; Colab pilot needs approval)
+experiment: text-to-sql-size-ladder
+kind: pilot
+device: cpu
+platform: mac
+seeds: [0, 1, 2]
+bootstrap: {enabled: true, B: 2000}
+data:
+  name: birdsql/bird_mini_dev
+  revision: 5b256b5a9c17478f06ed6912612e9a14d17065c8
+  split: mini_dev_sqlite
+  n_items: 50
+model:
+  name: Qwen/Qwen2.5-Coder-7B-Instruct-GGUF
+  revision: 13fb94bfda8c8cf22497dc57b78f391a9acb426a

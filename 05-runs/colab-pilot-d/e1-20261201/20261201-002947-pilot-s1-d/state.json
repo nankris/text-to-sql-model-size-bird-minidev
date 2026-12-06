@@ -1,0 +1,275 @@
+{
+ "header_summary": {
+  "experiment": "text-to-sql-size-ladder",
+  "kind": "pilot",
+  "continuation": 1,
+  "label": "colab-pilot-d",
+  "platform": "colab",
+  "device": "cuda",
+  "seed": 1,
+  "git": {
+   "commit": "73f72d1697f672fa0d0d98a05870ad5fd7f60e1a",
+   "dirty": false
+  },
+  "config_sha256": "fb39293df95c84c16f745f9ec05f27331adc8270f9047e6903a1be4eb9b9faa8",
+  "plan_sha256": "600ad542ab8fb3b1f46e32841b41aa34a0b6f1da0fe27214bf2af90caebc1e97",
+  "continuation_plan_sha256": "31ede7b81a491a007fe1c290d5453a18a46bdb6246472298b4be13be16d3f10b",
+  "approval_original": "APPROVED-BY-HARI: 2026-11-23 09:02 IST via CLI / CLI: \"go both\"",
+  "approval_continuation": "APPROVED-BY-HARI: 2026-11-25 06:17 IST via CLI / CLI: \"Approve everything\" \u2014 continuation 1 (pilot d).",
+  "builder_sha256": "0b4d3a337fa530c7d0f96271b79423ee3d76fa6fc59aa1ea720d3f08601283b4",
+  "script_sha256": "65968ecfaad5ec1548ff373e88f73e3ee18e4321be2c03ba05175aaec772fb2b"
+ },
+ "started_utc": "2026-11-30 18:59:43",
+ "models": {
+  "q7b": {
+   "id": "q7b",
+   "skipped": "nothing to do, all rows already complete in the resume source",
+   "resumed_done": 40,
+   "resume_source": "05-runs/colab-pilot-c/out/pilot_out/gen_q7b.jsonl",
+   "resume_source_sha256": "3e52606c320863db5dc138301c146a83f68ad1633b25a41d339ad67d3513c81e"
+  },
+  "q14b": {
+   "id": "q14b",
+   "skipped": "nothing to do, all rows already complete in the resume source",
+   "resumed_done": 40,
+   "resume_source": "05-runs/colab-pilot-c/out/pilot_out/gen_q14b.jsonl",
+   "resume_source_sha256": "bb7885d1b01d4f9f34aa0f270944fea3787e8e9f37222fc386646d926dbd9a54"
+  },
+  "ge4b": {
+   "id": "ge4b",
+   "resumed_done": 0,
+   "todo": 40,
+   "budget": {
+    "download_wait_s": 120,
+    "load_s": 240,
+    "gen_s": 1100
+   },
+   "port": 18080,
+   "download_wait_sec": 15.0,
+   "file_gb": 4.98,
+   "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+   "sha_matches_hf_lfs_etag": true,
+   "cmd": "-m /content/work/gemma-4-E4B-it-Q4_K_M.gguf -ngl 99 -c 16384 -np 2 -fa on --host 127.0.0.1 --port 18080 --seed 1 --no-webui --jinja --chat-template-kwargs {\"enable_thinking\": false}",
+   "gpu_mem_baseline_mib": 3,
+   "load_sec": 162.3,
+   "ready": true,
+   "vram_after_load_mib": 3455,
+   "gen_wall_sec": 674.8,
+   "stopped_early": null,
+   "complete": true,
+   "rows": 40,
+   "errors": 0,
+   "extract_counts": {
+    "ok_fence": 29,
+    "truncated": 11
+   },
+   "finish_counts": {
+    "stop": 18,
+    "length": 22
+   },
+   "prompt_tokens_max": 5670,
+   "completion_tokens_mean": 896.775,
+   "overflow": 0,
+   "reasoning_nonempty": 0,
+   "think_tag_in_reply": 16,
+   "decode_tps_mean": 33.92450476442444,
+   "prefill_tps_mean": 1986.415194369049,
+   "slot_s_per_question": 16.6415963858366,
+   "extract_rate": 0.725,
+   "truncated_rate": 0.55,
+   "peak_vram_mib": 3587,
+   "peak_vram_net_of_baseline_mib": 3584
+  },
+  "g12b": {
+   "id": "g12b",
+   "resumed_done": 35,
+   "todo": 5,
+   "budget": {
+    "download_wait_s": 60,
+    "load_s": 150,
+    "gen_s": 360
+   },
+   "port": 18080,
+   "download_wait_sec": 0.0,
+   "file_gb": 7.12,
+   "sha256": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+   "sha_matches_hf_lfs_etag": true,
+   "cmd": "-m /content/work/gemma-4-12b-it-Q4_K_M.gguf -ngl 99 -c 16384 -np 2 -fa on --host 127.0.0.1 --port 18080 --seed 1 --no-webui --jinja --chat-template-kwargs {\"enable_thinking\": false}",
+   "gpu_mem_baseline_mib": 3,
+   "load_sec": 72.1,
+   "ready": true,
+   "vram_after_load_mib": 8257,
+   "gen_wall_sec": 219.0,
+   "stopped_early": null,
+   "complete": true,
+   "rows": 5,
+   "errors": 0,
+   "extract_counts": {
+    "ok_fence": 4,
+    "truncated": 1
+   },
+   "finish_counts": {
+    "stop": 3,
+    "length": 2
+   },
+   "prompt_tokens_max": 2028,
+   "completion_tokens_mean": 681.4,
+   "overflow": 0,
+   "reasoning_nonempty": 0,
+   "think_tag_in_reply": 0,
+   "decode_tps_mean": 12.998446725384364,
+   "prefill_tps_mean": 276.58690228606963,
+   "slot_s_per_question": 41.30929090976715,
+   "extract_rate": 0.8,
+   "truncated_rate": 0.4,
+   "peak_vram_mib": 8267,
+   "peak_vram_net_of_baseline_mib": 8264
+  }
+ },
+ "runtime_uptime_s_at_start": 193.09,
+ "run_id": "20261201-002947-pilot-s1-d",
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "gpu_is_t4": true,
+ "nproc": 2,
+ "stray_servers_at_start": "705 /bin/sh -c pgrep -af llama-server",
+ "smi_fields": "memory.used,clocks.sm,temperature.gpu,utilization.gpu,clocks.max.sm,power.draw,clocks_throttle_reasons.active",
+ "gpu_mem_baseline_first_mib": 3,
+ "port": 18080,
+ "ports_busy": [],
+ "elapsed_s": 1229.0,
+ "prompt_sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+ "pilot_question_ids": [
+  13,
+  16,
+  41,
+  60,
+  61,
+  66,
+  67,
+  101,
+  116,
+  122,
+  129,
+  131,
+  146,
+  148,
+  160,
+  189,
+  194,
+  199,
+  218,
+  220,
+  223,
+  236,
+  250,
+  260,
+  262,
+  307,
+  349,
+  363,
+  384,
+  392,
+  396,
+  404,
+  409,
+  416,
+  441,
+  443,
+  449,
+  481,
+  487,
+  495
+ ],
+ "run_order": [
+  "q7b",
+  "q14b",
+  "ge4b",
+  "g12b"
+ ],
+ "engine": {
+  "llama": {
+   "sha256": "6b801ba0f920448edb87015d6f34e674f31d738cf2eb43769190315b646028e3",
+   "size": 220193637
+  },
+  "cudart": {
+   "sha256": "9a882bed2dfe05df7e6f4e50b41d4fba605b48a8df2283a8010bcc8dbc74196c",
+   "size": 594371482
+  },
+  "bindir": "/content/work/llama/llama-b12648",
+  "server": "/content/work/llama/llama-b12648/llama-server",
+  "cudart_libs_copied": 3,
+  "ldd_missing": [],
+  "version": "version: 1.0.0-dev (build 12648, commit 44d50873b)\nbuilt with GNU 13.3.0 for Linux x86_64",
+  "help_flags": {
+   "--no-webui": true,
+   "--jinja": true,
+   "--chat-template-kwargs": true,
+   "--flash-attn": true,
+   "-fa": true,
+   "--parallel": true,
+   "--ctx-size": true,
+   "--seed": true,
+   "--cache-prompt": true
+  },
+  "prepare_sec": 75.4
+ },
+ "ports_used": {
+  "ge4b": {
+   "port": 18080,
+   "busy": []
+  },
+  "g12b": {
+   "port": 18080,
+   "busy": []
+  }
+ },
+ "downloads": {
+  "ge4b": {
+   "status": "ready",
+   "etag": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+   "expected_sha256_pinned": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+   "size": 4977171584,
+   "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+   "download_sec": 90.0,
+   "sha_matches_hf_lfs_etag": true,
+   "sha_matches_pinned": true,
+   "path": "/content/work/gemma-4-E4B-it-Q4_K_M.gguf"
+  },
+  "g12b": {
+   "status": "ready",
+   "etag": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+   "expected_sha256_pinned": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+   "size": 7121861440,
+   "sha256": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+   "download_sec": 119.6,
+   "sha_matches_hf_lfs_etag": true,
+   "sha_matches_pinned": true,
+   "path": "/content/work/gemma-4-12b-it-Q4_K_M.gguf"
+  }
+ },
+ "deadman_armed_at_120s": false,
+ "total_sec": 1229.0,
+ "finished": true,
+ "checks": {
+  "ge4b": {
+   "overflow_zero": true,
+   "reasoning_zero": false,
+   "extract_rate_ge_95": false,
+   "truncated_rate": 0.55,
+   "complete": true
+  },
+  "g12b": {
+   "overflow_zero": true,
+   "reasoning_zero": true,
+   "extract_rate_ge_95": false,
+   "truncated_rate": 0.4,
+   "complete": true
+  }
+ },
+ "deadman_armed_at_end": false,
+ "deadman_record": null,
+ "pilot_verdict": {
+  "verdict": "PASS",
+  "reasons": []
+ }
+}

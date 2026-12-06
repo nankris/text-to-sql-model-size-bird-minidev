@@ -1,0 +1,20 @@
+[project]
+name = "text-to-sql-size-ladder"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pyyaml",
+  "matplotlib",
+  "huggingface-hub",
+  "transformers",
+  "func-timeout",
+  "psycopg2-binary",
+  "PyMySQL",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+# Add experiment deps with `uv add <pkg>`; commit uv.lock.

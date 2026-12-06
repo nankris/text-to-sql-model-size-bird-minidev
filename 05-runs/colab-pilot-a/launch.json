@@ -1,0 +1,6 @@
+{"platform":"colab","account":"(email omitted)","kind":"pilot","runtime":"T4, standard RAM","notebook":"Untitled12.ipynb (Hari's Drive, created by ml via browser)",
+ "start_ist":"2026-11-23 09:37","cu_before":192.01,"cu_source":"Colab > Runtime > View resources (UI), 0 active sessions before",
+ "script":"src/colab_pilot.py sha256 fc2205edd1211b45225c8ba87226cd90e6b4a6e4cfa6dfd8dea46905ec1f02f5 (verified on the VM)",
+ "approval":"04-review/approval.md (go both, 2026-11-23 09:02 IST)","guard":"no new model after 48 min; hard stop 18 CU, cap 20 CU, planning rate 2 CU/h",
+ "mcp":"Colab MCP connection failure was reported; default-browser causality was not verified. Legacy pilot was driven through browser CDP.",
+ "recovery_note":"2026-11-23: original launch time, balance and script hash retained as historical assertions, not independently remeasured. guard is the launch declaration, not evidence it was enforced. See run.json and preregistration deviation."}

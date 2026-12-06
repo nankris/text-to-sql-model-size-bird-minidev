@@ -1,0 +1,74 @@
+<|turn>user
+Task Overview:
+You are a data science expert. Below, you are provided with a database schema and a natural language question. Your task is to understand the schema and generate a valid SQL query to answer the question.
+
+Database Engine:
+SQLite
+
+Database Schema:
+CREATE TABLE `frpm` (
+    `CDSCode` TEXT, -- CDSCode; example: ['01100170109835', '01100170112607']
+    `Academic Year` TEXT, -- Academic Year; example: ['2014-2015']
+    `County Code` TEXT, -- County Code; example: ['01']
+    `District Code` INTEGER, -- District Code; example: [10017]
+    `School Code` TEXT, -- School Code; example: ['0109835', '0112607']
+    `County Name` TEXT, -- County Code; example: ['Alameda']
+    `District Name` TEXT, -- District Name; example: ['Alameda County Office of Education']
+    `School Name` TEXT, -- School Name; example: ['FAME Public Charter', 'Envision Academy for Arts & Technology']
+    `District Type` TEXT, -- District Type; example: ['County Office of Education (COE)']
+    `School Type` TEXT, -- School Type; example: ['K-12 Schools (Public)', 'High Schools (Public)']
+    `Educational Option Type` TEXT, -- Educational Option Type; example: ['Traditional']
+    `NSLP Provision Status` TEXT, -- NSLP Provision Status; example: ['Breakfast Provision 2']
+    `Charter School (Y/N)` INTEGER, -- Charter School (Y/N); example: [1]
+    `Charter School Number` TEXT, -- Charter School Number; example: ['0728', '0811']
+    `Charter Funding Type` TEXT, -- Charter Funding Type; example: ['Directly funded']
+    `IRC` INTEGER, -- example: [1]
+    `Low Grade` TEXT, -- Low Grade; example: ['K', '9']
+    `High Grade` TEXT, -- High Grade; example: ['12', '8']
+    `Enrollment (K-12)` REAL, -- Enrollment (K-12); example: [1087.0, 395.0]
+    `Free Meal Count (K-12)` REAL, -- Free Meal Count (K-12); example: [565.0, 186.0]
+    `Percent (%) Eligible Free (K-12)` REAL, -- example: [0.519779208831647, 0.470886075949367]
+    `FRPM Count (K-12)` REAL, -- Free or Reduced Price Meal Count (K-12); example: [715.0, 186.0]
+    `Percent (%) Eligible FRPM (K-12)` REAL, -- example: [0.657773689052438, 0.470886075949367]
+    `Enrollment (Ages 5-17)` REAL, -- Enrollment (Ages 5-17); example: [1070.0, 376.0]
+    `Free Meal Count (Ages 5-17)` REAL, -- Free Meal Count (Ages 5-17); example: [553.0, 182.0]
+    `Percent (%) Eligible Free (Ages 5-17)` REAL, -- example: [0.516822429906542, 0.484042553191489]
+    `FRPM Count (Ages 5-17)` REAL, -- example: [702.0, 182.0]
+    `Percent (%) Eligible FRPM (Ages 5-17)` REAL, -- example: [0.65607476635514, 0.484042553191489]
+    `2013-14 CALPADS Fall 1 Certification Status` INTEGER, -- 2013-14 CALPADS Fall 1 Certification Status; example: [1]
+    PRIMARY KEY (`CDSCode`),
+    FOREIGN KEY (`CDSCode`) REFERENCES `schools` (`CDSCode`)
+);
+
+CREATE TABLE `satscores` (
+    `cds` TEXT, -- California Department Schools; example: ['01100170000000', '01100170109835']
+    `rtype` TEXT, -- rtype; example: ['D', 'S']
+    `sname` TEXT, -- school name; example: [
+...
+]
+    `AdmLName3` TEXT, -- example: []
+    `AdmEmail3` TEXT, -- example: []
+    `LastUpdate` DATE, -- example: ['2015-06-23', '2015-09-01']
+    PRIMARY KEY (`CDSCode`)
+);
+This schema describes the database's structure, including tables, columns, primary keys, foreign keys, and any relevant relationships or constraints.
+
+Question:
+The identification number is the school's CDS code; Educational Instruction Level Code 'HS' identifies a high school; grades 9 through 12 means lowest grade 9 and highest grade 12; Breakfast Provision 2 is a National School Lunch Program provision status.
+I'm trying to verify where a school I was told about is located. It's a high school in Alameda County with Breakfast Provision 2 status, serving grades 9 through 12, and its identification number is 1611920113902. What city is this school in?
+
+Instructions:
+- Make sure you only output the information that is asked in the question. If the question asks for a specific column, make sure to only include that column in the SELECT clause, nothing more.
+- The generated query should return all of the information asked in the question without any missing or extra information.
+- Before generating the final SQL query, please think through the steps of how to write the query.
+
+Output Format:
+In your answer, please enclose the generated SQL query in a code block:
+```sql
+-- Your SQL query
+```
+
+Take a deep breath and think step by step to find the correct SQL query.<turn|>
+<|turn>model
+<|channel>thought
+<channel|>

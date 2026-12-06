@@ -1,0 +1,110 @@
+{
+ "run_id": "20261130-211858-pilot_scoring-s0-pilot-kaggle-q7b-attempt3",
+ "kind": "pilot_scoring",
+ "seed": 0,
+ "config_path": "/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pilot_score_cfg_pilot-kaggle-q7b-attempt3.json",
+ "config_sha256": "4113179ae18248c5bb34292b8f32456ac614a9d1dabb7435e6eec39df8773eb9",
+ "config": {
+  "experiment": "text-to-sql-size-ladder",
+  "kind": "pilot_scoring",
+  "device": "cpu",
+  "platform": "mac",
+  "seeds": [
+   0
+  ],
+  "sources": [
+   "q7b=05-runs/kaggle-pilots/out/q7b-attempt3-20261130/exp2/05-runs/20261130-205319-pilot-s1-pilot_q7b/gen_q7b.jsonl"
+  ],
+  "scorer": "src/score.py strict EX, timeout 120.0",
+  "db_root": "<local path>",
+  "gold": "data/baseline_inference__mini_dev_sqlite.jsonl",
+  "database_ids_checked": [
+   "california_schools",
+   "card_games",
+   "codebase_community",
+   "debit_card_specializing",
+   "european_football_2",
+   "financial",
+   "formula_1",
+   "student_club",
+   "superhero",
+   "thrombosis_prediction",
+   "toxicology"
+  ],
+  "selection_files_sha256": {
+   "03-plan/main-run-selection.json": "bb94c99998153019f5080d8c8c6ec55f0ce0eb8103d8ba4ef8877d2c7383a903",
+   "03-plan/pilot-d-cu-measurements.json": "44ccfbb18fbce372c32a42fabfb69cd6f7cc93014e3bb6e88e48ef4eae204e63"
+  },
+  "scorer_sha256": {
+   "score.py": "e69d72be2d82e5990bf519da256fdcfad6478bdb109ca7f3c3f18571002cc273",
+   "extract.py": "8ff4242b80bbb0e1fd76d72ae8b35c30cb48d63380818e0cd2088484ac60e550",
+   "pilot_score.py": "43fd219ca1b1df1feaceb4b0676578538f1b07100d716f82073b0b3b6762405b"
+  }
+ },
+ "git": {
+  "commit": "74a9333b6eb4fc0ec81e5c63594c6307f5269843",
+  "dirty": true
+ },
+ "env": {
+  "python": "3.12.13",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8,
+  "hostname_hash": "ad3613aab5",
+  "packages": {
+   "numpy": "2.5.4",
+   "torch": "2.15.0",
+   "transformers": "5.22.2",
+   "datasets": "5.1.0",
+   "accelerate": "1.15.0",
+   "mlx": "0.32.4",
+   "mlx_lm": "0.32.2",
+   "scipy": "1.18.1"
+  },
+  "gpu": "apple-mps",
+  "chip": "Apple M2",
+  "mem_gb": 16.0
+ },
+ "approval": null,
+ "start": "2026-11-30 21:18:58 IST",
+ "status": "ok",
+ "end": "2026-11-30 21:19:04 IST",
+ "wall_s": 5.422,
+ "timings_s": {},
+ "metrics": {
+  "models": {
+   "q7b": {
+    "n_scored": 40,
+    "ex": 0.1,
+    "ex_ci95": [
+     0.03957952868260638,
+     0.23051775227522298
+    ],
+    "n_correct": 4,
+    "valid_sql_rate": 0.775,
+    "exec_status_counts": {
+     "pred_error": 9,
+     "ok": 31
+    },
+    "extract_counts": {
+     "ok_fence": 40
+    },
+    "truncated": 0,
+    "extract_disagrees_with_runner": 0
+   }
+  },
+  "merge_report": {
+   "q7b": {
+    "files": [
+     "05-runs/kaggle-pilots/out/q7b-attempt3-20261130/exp2/05-runs/20261130-205319-pilot-s1-pilot_q7b/gen_q7b.jsonl"
+    ],
+    "rows_read": 40,
+    "error_rows": 0,
+    "duplicate_same": 0,
+    "duplicate_conflict": 0,
+    "usable": 40
+   }
+  }
+ }
+}

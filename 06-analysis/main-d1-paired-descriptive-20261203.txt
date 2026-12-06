@@ -1,0 +1,4 @@
+Descriptive paired comparison, D1 n=100, one seed, bootstrap B=5000 over items (seed 0). Not a registered primary test; ladder incomplete (g12b not run).
+q14b - q7b: diff +0.05 CI95 [+0.00,+0.10] discordant q14b only 6, q7b only 1
+q14b - ge4b: diff -0.09 CI95 [-0.16,-0.02] discordant q14b only 2, ge4b only 11
+ge4b - q7b: diff +0.14 CI95 [+0.06,+0.22] discordant ge4b only 16, q7b only 2

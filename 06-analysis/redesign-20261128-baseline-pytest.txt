@@ -1,0 +1,556 @@
+........................................................................ [ 33%]
+........FFFF...................FFFF.FF...FF.....FFFF..F................. [ 67%]
+......................................................................   [100%]
+=================================== FAILURES ===================================
+________ test_deadline_path_produces_zip_and_collect_ready_before_kill _________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_deadline_path_produces_zi0')
+
+    def test_deadline_path_produces_zip_and_collect_ready_before_kill(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        def mod(h):
+            h["budget"].update(script_deadline_s=10, request_timeout_s=1, min_left_to_start_model_s=0.5, download_min_left_s=0.5)
+            h["budget"]["models"]["ge4b"]["gen_s"] = 0.6
+    
+        hooks = SlowAfterModel(repo)
+        hooks.zip_path = tmp_path / "out.zip"
+>       pilot, _ = make(repo, tmp_path, header_mod=mod, hooks=hooks)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_________ test_normal_path_zip_and_collect_ready_without_deadline_flag _________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_normal_path_zip_and_colle0')
+
+    def test_normal_path_zip_and_collect_ready_without_deadline_flag(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, _ = make(repo, tmp_path)
+                   ^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+___________ test_generation_budget_stops_cleanly_with_no_error_rows ____________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_generation_budget_stops_c0')
+
+    def test_generation_budget_stops_cleanly_with_no_error_rows(tmp_path):
+        repo = make_repo(tmp_path)
+        log = tmp_path / "requests.log"
+    
+        def mod(h):
+            h["budget"]["models"]["ge4b"]["gen_s"] = 1.0
+    
+>       pilot, _ = make(repo, tmp_path, header_mod=mod, knobs={"ge4b": {"FAKE_DELAY_S": "0.25"}}, log=log)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:151: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_______________ test_full_run_rows_only_for_todo_and_provenance ________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_full_run_rows_only_for_to0')
+
+    def test_full_run_rows_only_for_todo_and_provenance(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, hooks = make(repo, tmp_path)
+                       ^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:168: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+__________ test_etag_mismatch_fails_closed_and_next_model_still_runs ___________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_etag_mismatch_fails_close0')
+
+    def test_etag_mismatch_fails_closed_and_next_model_still_runs(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        class BadEtag(FakeHooks):
+            def head_etag(self, url):
+                return "0" * 64 if "E4B" in url or "ge4b" in url else super().head_etag(url)
+    
+>       pilot, _ = make(repo, tmp_path, hooks=BadEtag(repo))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:255: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+________________ test_g12b_sha_must_equal_pilot_c_pinned_value _________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_g12b_sha_must_equal_pilot0')
+
+    def test_g12b_sha_must_equal_pilot_c_pinned_value(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, _ = make(repo, tmp_path, header_mod=lambda h: h["expected_sha256"].update(g12b="1" * 64))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:264: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_____________________ test_no_reference_hash_fails_closed ______________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_no_reference_hash_fails_c0')
+
+    def test_no_reference_hash_fails_closed(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        class NoEtag(FakeHooks):
+            def head_etag(self, url):
+                return None
+    
+>       pilot, _ = make(repo, tmp_path, hooks=NoEtag(repo), header_mod=lambda h: h["expected_sha256"].pop("ge4b"))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:279: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+______________________ test_stale_reused_file_is_replaced ______________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_stale_reused_file_is_repl0')
+
+    def test_stale_reused_file_is_replaced(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, hooks = make(repo, tmp_path)
+                       ^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:287: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_ test_server_and_smi_released_after_exception_and_next_model_binds_same_port __
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_server_and_smi_released_a0')
+
+    def test_server_and_smi_released_after_exception_and_next_model_binds_same_port(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, hooks = make(repo, tmp_path, pilot_cls=FailingSave)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:321: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+____ test_gpu_memory_baseline_recorded_before_first_server_and_peak_is_net _____
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_gpu_memory_baseline_recor0')
+
+    def test_gpu_memory_baseline_recorded_before_first_server_and_peak_is_net(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        class Smi500(FakeHooks):
+            calls = 0
+    
+            def smi_fields(self):
+                return "memory.used"
+    
+            def smi_sample(self, fields):
+                Smi500.calls += 1
+                return ["500"] if Smi500.calls <= 2 else ["2500"]             # call 1: first baseline, call 2: ge4b baseline, then the sampler
+    
+>       pilot, _ = make(repo, tmp_path, hooks=Smi500(repo))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:345: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_______________________ test_deadman_warning_and_record ________________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_deadman_warning_and_recor0')
+
+    def test_deadman_warning_and_record(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        def mod(h):
+            h["budget"]["watchdog_poll_s"] = 0.05
+    
+>       pilot, _ = make(repo, tmp_path, header_mod=mod)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:403: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+___________________ test_replica_files_match_embedded_hashes ___________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_replica_files_match_embed0')
+
+    def test_replica_files_match_embedded_hashes(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, _ = make(repo, tmp_path)
+                   ^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:412: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_________________ test_t4_run_passes_and_run_json_status_is_ok _________________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_t4_run_passes_and_run_jso0')
+
+    def test_t4_run_passes_and_run_json_status_is_ok(tmp_path):
+        repo = make_repo(tmp_path)
+        hooks = _gpu_hooks(repo, "Tesla T4, 15360 MiB, 535.104.05")
+>       pilot, _ = make(repo, tmp_path, header_mod=_require_gpu, hooks=hooks)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:455: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+____________ test_pilot_verdict_fails_when_both_models_are_dropped _____________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_pilot_verdict_fails_when_0')
+
+    def test_pilot_verdict_fails_when_both_models_are_dropped(tmp_path):
+        repo = make_repo(tmp_path)
+>       pilot, _ = make(repo, tmp_path, knobs={"ge4b": {"FAKE_EXIT_RC": "1"}, "g12b": {"FAKE_EXIT_RC": "1"}})
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:464: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_________ test_pilot_verdict_fails_on_one_error_row_and_on_short_rows __________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_pilot_verdict_fails_on_on0')
+
+    def test_pilot_verdict_fails_on_one_error_row_and_on_short_rows(tmp_path):
+        repo = make_repo(tmp_path)
+        q = str(pilot_ids()[3])
+>       pilot, _ = make(repo, tmp_path, knobs={"ge4b": {"FAKE_FAIL_QIDS": q}})
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:476: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_____________ test_pilot_verdict_fails_when_hard_deadline_was_hit ______________
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_pilot_verdict_fails_when_1')
+
+    def test_pilot_verdict_fails_when_hard_deadline_was_hit(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        def mod(h):
+            h["budget"].update(script_deadline_s=10, request_timeout_s=1, min_left_to_start_model_s=0.5, download_min_left_s=0.5)
+            h["budget"]["models"]["ge4b"]["gen_s"] = 0.6
+    
+        hooks = SlowAfterModel(repo)
+        hooks.zip_path = tmp_path / "out.zip"
+>       pilot, _ = make(repo, tmp_path, header_mod=mod, hooks=hooks)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:495: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+_ test_each_model_gets_its_own_port_record_and_exited_server_is_restarted_once _
+
+tmp_path = PosixPath('/private/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pytest-of-harikrishna/pytest-77/test_each_model_gets_its_own_p0')
+
+    def test_each_model_gets_its_own_port_record_and_exited_server_is_restarted_once(tmp_path):
+        repo = make_repo(tmp_path)
+    
+        class ExitFirst(FakeHooks):
+            n = 0
+    
+            def server_cmd(self, eng, model, path, port, help_flags):
+                cmd = super().server_cmd(eng, model, path, port, help_flags)
+                ExitFirst.n += 1
+                if ExitFirst.n == 1:                    # the first server start for ge4b dies at once, like a bind failure
+                    cmd = ["env", "FAKE_EXIT_RC=1", *cmd[1:]]
+                return cmd
+    
+>       pilot, _ = make(repo, tmp_path, hooks=ExitFirst(repo))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:581: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py:27: in make
+    header["ports"] = free_ports(4)
+                      ^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 4
+
+    def free_ports(n=4):
+        """OS assigned ports, so that a second suite running on this Mac (the fixed 18080 to 18083 were shared) cannot collide."""
+        socks = []
+        try:
+            for _ in range(n):
+                s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+>               s.bind(("127.0.0.1", 0))
+E               PermissionError: [Errno 1] Operation not permitted
+
+experiments/2026-11-22-text-to-sql-size-ladder/tests/conftest.py:170: PermissionError
+=========================== short test summary info ============================
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_deadline_path_produces_zip_and_collect_ready_before_kill
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_normal_path_zip_and_collect_ready_without_deadline_flag
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_generation_budget_stops_cleanly_with_no_error_rows
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_full_run_rows_only_for_todo_and_provenance
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_etag_mismatch_fails_closed_and_next_model_still_runs
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_g12b_sha_must_equal_pilot_c_pinned_value
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_no_reference_hash_fails_closed
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_stale_reused_file_is_replaced
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_server_and_smi_released_after_exception_and_next_model_binds_same_port
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_gpu_memory_baseline_recorded_before_first_server_and_peak_is_net
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_deadman_warning_and_record
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_replica_files_match_embedded_hashes
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_t4_run_passes_and_run_json_status_is_ok
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_pilot_verdict_fails_when_both_models_are_dropped
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_pilot_verdict_fails_on_one_error_row_and_on_short_rows
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_pilot_verdict_fails_when_hard_deadline_was_hit
+FAILED experiments/2026-11-22-text-to-sql-size-ladder/tests/test_runner_v3.py::test_each_model_gets_its_own_port_record_and_exited_server_is_restarted_once
+17 failed, 197 passed in 37.90s

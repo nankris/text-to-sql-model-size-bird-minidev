@@ -1,0 +1,35 @@
+{
+  "record_type": "manual_evidence_transcription",
+  "recorded_date": "2026-11-23",
+  "launch": {
+    "source": "05-runs/colab-pilot-a/launch.json",
+    "precision": "minute",
+    "independently_verified": false
+  },
+  "deletion": {
+    "time": "2026-11-23T10:39:00+05:30",
+    "precision": "minute",
+    "source": "Hari's CPU only recovery request, 2026-11-23",
+    "state": "runtime_deleted"
+  },
+  "resources_after": {
+    "available_cu": "190.83",
+    "usage_cu_per_hour_displayed_approximately": "0",
+    "active_sessions": 0,
+    "connected": false,
+    "source": "logs/2026-11-23-colab-resources-runtime-deleted.png",
+    "source_original": "<local path>",
+    "sha256": "38b71b5e469bb47b0a421867cc925403db545dd8fff4838552e595d77b6bb2df",
+    "verification": "Visually read saved image, no browser interaction. Screenshot shows Reconnect, Not connected to runtime, 190.83 available, approximately 0 per hour, 0 active sessions. Its cell footer says 10:38 AM, not the deletion timestamp. Deletion time comes from Hari, not image pixels."
+  },
+  "generation": {
+    "predictions": 0,
+    "source": "Hari reports no model generation; diagnostics show compilation only and contain no model results. No complete remote output archive was recovered."
+  },
+  "limits": {
+    "pilot_hours": "0.8",
+    "source": "03-plan/preregistration.md, original Pilot plan stop rule, unchanged"
+  },
+  "pre_repair_git_commit": "418ce962af727dba4c70a26df2e077ea174e3013",
+  "legacy_driver_sha256_before_archival_guard": "eb17061ffa32ca4f9f9c0b28fdb46a7941cde3193b37fe06bd0a2ba1ff74e33e"
+}

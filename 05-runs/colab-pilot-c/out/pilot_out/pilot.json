@@ -1,0 +1,202 @@
+{
+ "started_utc": "2026-11-23 17:46:20",
+ "header": {
+  "experiment": "text-to-sql-size-ladder",
+  "kind": "pilot",
+  "platform": "colab",
+  "device": "cuda",
+  "deadline_s": 2880,
+  "approval": "APPROVED-BY-HARI: 2026-11-23 09:02 IST via CLI / CLI: \"go both\"",
+  "git_commit": "e3ed2bc1c817fb5fc9cab0a288f78f41e750e78a",
+  "git_dirty": false,
+  "config_sha256": "6e109654521c38065e57591112fce09ccbc39365cd3cc714459508acf2fb1c6a",
+  "plan_sha256": "f87aa6ff07d0c6be3c04b8a1c5c0c90c7b94afcf13fb79fe7f760ec8ea039dfb",
+  "batch_instruction": "engine b12648 prebuilt CUDA per Hari 2026-11-23 20:37-20:39 IST batch brief; see Deviation in 03-plan"
+ },
+ "models": {
+  "q7b": {
+   "id": "q7b",
+   "download_wait_sec": 0.0,
+   "file_gb": 4.68,
+   "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+   "sha_matches_hf_lfs_etag": true,
+   "cmd": "-m /content/work/qwen2.5-coder-7b-instruct-q4_k_m.gguf -ngl 99 -c 16384 -np 2 -fa on --host 127.0.0.1 --port 18080 --seed 1 --no-webui",
+   "load_sec": 138.3,
+   "ready": true,
+   "vram_after_load_mib": 5339,
+   "gen_wall_sec": 612.1,
+   "n": 40,
+   "errors": 0,
+   "extract_counts": {
+    "ok_fence": 40
+   },
+   "finish_counts": {
+    "stop": 40
+   },
+   "prompt_tokens_max": 5154,
+   "prompt_tokens_total": 101086,
+   "completion_tokens_total": 18454,
+   "completion_tokens_mean": 461.35,
+   "overflow": 0,
+   "reasoning_nonempty": 0,
+   "think_tag_in_reply": 0,
+   "decode_tps_mean": 20.192916626243623,
+   "prefill_tps_mean": 1057.413644975329,
+   "agg_completion_tps": 30.148668518215977,
+   "s_per_question_wall": 15.3025,
+   "peak_vram_mib": 5351
+  },
+  "q14b": {
+   "id": "q14b",
+   "download_wait_sec": 0.0,
+   "file_gb": 8.99,
+   "sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+   "sha_matches_hf_lfs_etag": true,
+   "cmd": "-m /content/work/qwen2.5-coder-14b-instruct-q4_k_m.gguf -ngl 99 -c 16384 -np 2 -fa on --host 127.0.0.1 --port 18080 --seed 1 --no-webui",
+   "load_sec": 42.0,
+   "ready": true,
+   "vram_after_load_mib": 11481,
+   "gen_wall_sec": 1056.4,
+   "n": 40,
+   "errors": 0,
+   "extract_counts": {
+    "ok_fence": 40
+   },
+   "finish_counts": {
+    "stop": 40
+   },
+   "prompt_tokens_max": 5154,
+   "prompt_tokens_total": 101086,
+   "completion_tokens_total": 18718,
+   "completion_tokens_mean": 467.95,
+   "overflow": 0,
+   "reasoning_nonempty": 0,
+   "think_tag_in_reply": 0,
+   "decode_tps_mean": 10.000933319684433,
+   "prefill_tps_mean": 521.62647832988,
+   "agg_completion_tps": 17.718667171525937,
+   "s_per_question_wall": 26.410000000000004,
+   "peak_vram_mib": 11489
+  }
+ },
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "nvidia_smi_full": "Mon Nov 23 17:46:20 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n| N/A   37C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n",
+ "nproc": 2,
+ "python": "3.13.16",
+ "numpy": "2.4.6",
+ "os_release": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"",
+ "pip_freeze_sha256": "a6eebfff272109bc4732b72d4bb1a0892d73e3db37c8f35d3afd7f32dcff0b80",
+ "script_sha256": "252e640108e589b040dc07f735ba912b9f41c25a8dd2f212ae039a504e482656",
+ "elapsed_s": 2880.2,
+ "prompt_sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+ "prompt_sha_ok": true,
+ "pilot_question_ids": [
+  13,
+  16,
+  41,
+  60,
+  61,
+  66,
+  67,
+  101,
+  116,
+  122,
+  129,
+  131,
+  146,
+  148,
+  160,
+  189,
+  194,
+  199,
+  218,
+  220,
+  223,
+  236,
+  250,
+  260,
+  262,
+  307,
+  349,
+  363,
+  384,
+  392,
+  396,
+  404,
+  409,
+  416,
+  441,
+  443,
+  449,
+  481,
+  487,
+  495
+ ],
+ "downloads": {
+  "q7b": {
+   "status": "ready",
+   "etag": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+   "size": 4683073536,
+   "download_sec": 0.3,
+   "sha256": "509287f78cb4d4cf6b3843734733b914b2c158e43e22a7f4bf5e963800894d3c",
+   "sha_matches_hf_lfs_etag": true,
+   "path": "/content/work/qwen2.5-coder-7b-instruct-q4_k_m.gguf"
+  },
+  "q14b": {
+   "status": "ready",
+   "etag": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+   "size": 8988110272,
+   "download_sec": 0.4,
+   "sha256": "c1e659736d89ac1065fb495330fb824d94001974a4bfa78e7270e43476a8d940",
+   "sha_matches_hf_lfs_etag": true,
+   "path": "/content/work/qwen2.5-coder-14b-instruct-q4_k_m.gguf"
+  },
+  "g12b": {
+   "status": "ready",
+   "etag": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+   "size": 7121861440,
+   "download_sec": 0.4,
+   "sha256": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+   "sha_matches_hf_lfs_etag": true,
+   "path": "/content/work/gemma-4-12b-it-Q4_K_M.gguf"
+  },
+  "ge4b": {
+   "status": "ready",
+   "etag": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+   "size": 4977171584,
+   "download_sec": 0.5,
+   "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+   "sha_matches_hf_lfs_etag": true,
+   "path": "/content/work/gemma-4-E4B-it-Q4_K_M.gguf"
+  }
+ },
+ "engine": {
+  "llama": {
+   "sha256": "6b801ba0f920448edb87015d6f34e674f31d738cf2eb43769190315b646028e3",
+   "size": 220193637
+  },
+  "cudart": {
+   "sha256": "9a882bed2dfe05df7e6f4e50b41d4fba605b48a8df2283a8010bcc8dbc74196c",
+   "size": 594371482
+  },
+  "bindir": "/content/work/llama/llama-b12648",
+  "server": "/content/work/llama/llama-b12648/llama-server",
+  "cudart_libs_copied": 3,
+  "ldd_missing": [],
+  "version": "version: 1.0.0-dev (build 12648, commit 44d50873b)\nbuilt with GNU 13.3.0 for Linux x86_64",
+  "help_flags": {
+   "--no-webui": true,
+   "--jinja": true,
+   "--chat-template-kwargs": true,
+   "--flash-attn": true,
+   "-fa": true,
+   "--parallel": true,
+   "--ctx-size": true,
+   "--seed": true,
+   "--cache-prompt": true
+  },
+  "prepare_sec": 47.3
+ },
+ "deadline_hit": true,
+ "deadline_note": "hard deadline 2880s reached; process group killed"
+}

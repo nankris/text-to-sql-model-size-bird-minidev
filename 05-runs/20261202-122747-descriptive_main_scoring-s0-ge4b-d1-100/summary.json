@@ -1,0 +1,47 @@
+{
+ "models": {
+  "ge4b": {
+   "n_scored": 100,
+   "ex": 0.21,
+   "ex_ci95": [
+    0.141656540619153,
+    0.29979968834089865
+   ],
+   "n_correct": 21,
+   "valid_sql_rate": 0.86,
+   "exec_status_counts": {
+    "pred_error": 14,
+    "ok": 86
+   },
+   "extract_counts": {
+    "ok_fence": 100
+   },
+   "truncated": 0,
+   "extract_disagrees_with_runner": 0
+  }
+ },
+ "merge_report": {
+  "ge4b": {
+   "files": [
+    "data/out/main_000/gen_ge4b.jsonl"
+   ],
+   "rows_read": 100,
+   "error_rows": 0,
+   "duplicate_same": 0,
+   "duplicate_conflict": 0,
+   "usable": 100
+  }
+ },
+ "interpretation": "incomplete ladder, standalone descriptive slice, no primary hypothesis decision",
+ "source_hashes": {
+  "data/out/main_000/gen_ge4b.jsonl": "75b784fe30bf1a7c1baaedfbe12afb337c4e9eb88fda305b9e305ddee1faa354",
+  "data/out/main_000/run.json": "e16921ffd4e4dc8766f48338f092768006b998692424643d4e17d0caaa5e3b7c",
+  "data/baseline_inference__mini_dev_sqlite.jsonl": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+  "src/score.py": "e69d72be2d82e5990bf519da256fdcfad6478bdb109ca7f3c3f18571002cc273",
+  "src/extract.py": "8ff4242b80bbb0e1fd76d72ae8b35c30cb48d63380818e0cd2088484ac60e550",
+  "src/pilot_score.py": "43fd219ca1b1df1feaceb4b0676578538f1b07100d716f82073b0b3b6762405b",
+  "06-analysis/stats.py": "33c02205365eea67099fbbb850159c924b495e58545dd127bbb0812d26aa5bc1",
+  "06-analysis/score_collected_main.py": "f6003de5e0c3ac57f92a2bd8ac61cb8bea8ea877d183b5861ce4e990adf27fb4",
+  "uv.lock": "c1653b9b85514912ba524766d33d2700538d74a1e9ff8835a4d7784e3b7b8259"
+ }
+}

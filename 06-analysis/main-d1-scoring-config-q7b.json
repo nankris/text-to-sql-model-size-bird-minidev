@@ -1,0 +1,40 @@
+{
+  "database_sha256": {
+    "california_schools": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+    "card_games": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+    "codebase_community": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+    "debit_card_specializing": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+    "european_football_2": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+    "financial": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+    "formula_1": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+    "student_club": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+    "superhero": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+    "thrombosis_prediction": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+    "toxicology": "35ef27ae6bdfda530e125ed369666ac0abb8bc8c0bcc0ad09407f547ecb61a93"
+  },
+  "dataset": "d1",
+  "device": "cpu",
+  "experiment": "text-to-sql-size-ladder",
+  "interval": "Wilson 95 percent, descriptive item uncertainty only",
+  "kind": "descriptive_main_scoring",
+  "main_status": "descriptive D1 slice per model, no pooling with pilots, no primary hypothesis decision",
+  "model": "q7b",
+  "n": 100,
+  "platform": "mac",
+  "seeds": [
+    0
+  ],
+  "source_generation_seed": 0,
+  "source_hashes": {
+    "06-analysis/score_collected_main_generic.py": "cecb322682fb8afb367a14b5aeba46d8d52c9cb2678cf459d5ec119410c6a2c0",
+    "06-analysis/stats.py": "33c02205365eea67099fbbb850159c924b495e58545dd127bbb0812d26aa5bc1",
+    "data/baseline_inference__mini_dev_sqlite.jsonl": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+    "data/out/main_001/exp2/05-runs/20261202-191031-full-s0-main_001/gen_q7b.jsonl": "c1f77a3bab4cfff18dedf94ef0682b6f4666ddad8fe120974e35a459e7bd51a6",
+    "data/out/main_001/exp2/05-runs/20261202-191031-full-s0-main_001/run.json": "3341dbba7248120ff71822eaf5886606e7a0427693aea7d196e573c91c7b90aa",
+    "src/extract.py": "8ff4242b80bbb0e1fd76d72ae8b35c30cb48d63380818e0cd2088484ac60e550",
+    "src/pilot_score.py": "43fd219ca1b1df1feaceb4b0676578538f1b07100d716f82073b0b3b6762405b",
+    "src/score.py": "e69d72be2d82e5990bf519da256fdcfad6478bdb109ca7f3c3f18571002cc273",
+    "uv.lock": "c1653b9b85514912ba524766d33d2700538d74a1e9ff8835a4d7784e3b7b8259"
+  },
+  "timeout_s": 120.0
+}

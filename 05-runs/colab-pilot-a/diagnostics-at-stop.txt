@@ -1,0 +1,95 @@
+2026-11-23T05:08:59+00:00
+{
+ "started": "2026-11-23 04:13:31 UTC",
+ "prompt_sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+ "prompt_sha_ok": true,
+ "pilot_question_ids": [
+  13,
+  16,
+  41,
+  60,
+  61,
+  66,
+  67,
+  101,
+  116,
+  122,
+  129,
+  131,
+  146,
+  148,
+  160,
+  189,
+  194,
+  199,
+  218,
+  220,
+  223,
+  236,
+  250,
+  260,
+  262,
+  307,
+  349,
+  363,
+  384,
+  392,
+  396,
+  404,
+  409,
+  416,
+  441,
+  443,
+  449,
+  481,
+  487,
+  495
+ ],
+ "pip_hf": [
+  "huggingface_hub==1.33.0",
+  "numpy==2.4.6"
+ ],
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "nproc": 2,
+ "llama_commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+ "build": {
+  "ok": false,
+  "sec": 63.3
+ },
+ "fatal": "llama.cpp build failed"
+}
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+
+[    9.5s] $ cd /content/llama.cpp && git rev-parse HEAD
+[    9.5s] $ cd /content/llama.cpp && cmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75 -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF -DLLAMA_BUILD_UI=OFF -DLLAMA_USE_PREBUILT_UI=OFF -D
+[ 1584.3s] $ pgrep -f '[c]make --build'
+[ 1584.3s] waiting for running cmake build
+[ 1599.3s] $ pgrep -f '[c]make --build'
+[ 1599.3s] waiting for running cmake build
+[ 1614.3s] $ pgrep -f '[c]make --build'
+[ 1614.3s] waiting for running cmake build
+[ 1629.3s] $ pgrep -f '[c]make --build'
+[ 1629.3s] waiting for running cmake build
+[ 45%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq2_s.cu.o
+[ 45%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq2_xs.cu.o
+[ 45%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq2_xxs.cu.o
+[ 45%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq3_s.cu.o
+[ 46%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq3_xxs.cu.o
+[ 46%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq4_nl.cu.o
+[ 46%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-iq4_xs.cu.o
+[ 46%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-mxfp4.cu.o
+[ 47%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-nvfp4.cu.o
+[ 47%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-q1_0.cu.o
+[ 47%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-q2_0.cu.o
+[ 47%] Building CUDA object ggml/src/ggml-cuda/CMakeFiles/ggml-cuda.dir/template-instances/mmq-instance-q2_k.cu.o
+Tesla T4, 0 MiB, 0 %

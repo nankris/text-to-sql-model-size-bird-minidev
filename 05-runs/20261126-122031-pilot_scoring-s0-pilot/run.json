@@ -1,0 +1,214 @@
+{
+ "run_id": "20261126-122031-pilot_scoring-s0-pilot",
+ "kind": "pilot_scoring",
+ "seed": 0,
+ "config_path": "/var/folders/cq/z2qr3vmj0156bs48l08ryk_h0000gn/T/pilot_score_cfg_pilot.json",
+ "config_sha256": "d1ff7e0a771f100ed64eef6b335aa16980600afe75f3dfaa92d655e519244e68",
+ "config": {
+  "experiment": "text-to-sql-size-ladder",
+  "kind": "pilot_scoring",
+  "device": "cpu",
+  "platform": "mac",
+  "seeds": [
+   0
+  ],
+  "sources": [
+   "q7b=05-runs/colab-pilot-c/out/pilot_out/gen_q7b.jsonl",
+   "q14b=05-runs/colab-pilot-c/out/pilot_out/gen_q14b.jsonl",
+   "ge4b=05-runs/colab-pilot-d/20261126-114426-pilot-s1-d/gen_ge4b.jsonl",
+   "g12b=05-runs/colab-pilot-c/out/pilot_out/gen_g12b.jsonl",
+   "g12b=05-runs/colab-pilot-d/20261126-114426-pilot-s1-d/gen_g12b.jsonl"
+  ],
+  "scorer": "src/score.py strict EX, timeout 120.0",
+  "db_root": "<local path>",
+  "gold": "data/baseline_inference__mini_dev_sqlite.jsonl",
+  "database_ids_checked": [
+   "california_schools",
+   "card_games",
+   "codebase_community",
+   "debit_card_specializing",
+   "european_football_2",
+   "financial",
+   "formula_1",
+   "student_club",
+   "superhero",
+   "thrombosis_prediction",
+   "toxicology"
+  ],
+  "selection_files_sha256": {
+   "03-plan/main-run-selection.json": "bb94c99998153019f5080d8c8c6ec55f0ce0eb8103d8ba4ef8877d2c7383a903",
+   "03-plan/pilot-d-cu-measurements.json": "44ccfbb18fbce372c32a42fabfb69cd6f7cc93014e3bb6e88e48ef4eae204e63"
+  },
+  "scorer_sha256": {
+   "score.py": "e69d72be2d82e5990bf519da256fdcfad6478bdb109ca7f3c3f18571002cc273",
+   "extract.py": "8ff4242b80bbb0e1fd76d72ae8b35c30cb48d63380818e0cd2088484ac60e550",
+   "pilot_score.py": "43fd219ca1b1df1feaceb4b0676578538f1b07100d716f82073b0b3b6762405b"
+  }
+ },
+ "git": {
+  "commit": "7920ada38db7accb272683b088d4aefec4529c91",
+  "dirty": true
+ },
+ "env": {
+  "python": "3.12.13",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8,
+  "hostname_hash": "ad3613aab5",
+  "packages": {
+   "numpy": "2.5.4",
+   "torch": "2.15.0",
+   "transformers": "5.22.2",
+   "datasets": "5.1.0",
+   "accelerate": "1.15.0",
+   "mlx": "0.32.4",
+   "mlx_lm": "0.32.2",
+   "scipy": "1.18.1"
+  },
+  "gpu": "apple-mps",
+  "chip": "Apple M2",
+  "mem_gb": 16.0
+ },
+ "approval": null,
+ "start": "2026-11-26 12:20:31 IST",
+ "status": "ok",
+ "end": "2026-11-26 12:20:51 IST",
+ "wall_s": 19.574,
+ "timings_s": {},
+ "metrics": {
+  "models": {
+   "q7b": {
+    "n_scored": 40,
+    "ex": 0.075,
+    "ex_ci95": [
+     0.025836025774588198,
+     0.19864233524310543
+    ],
+    "n_correct": 3,
+    "valid_sql_rate": 0.75,
+    "exec_status_counts": {
+     "pred_error": 10,
+     "ok": 30
+    },
+    "extract_counts": {
+     "ok_fence": 40
+    },
+    "truncated": 0,
+    "extract_disagrees_with_runner": 0
+   },
+   "q14b": {
+    "n_scored": 40,
+    "ex": 0.125,
+    "ex_ci95": [
+     0.05459500250945401,
+     0.261121198388511
+    ],
+    "n_correct": 5,
+    "valid_sql_rate": 0.775,
+    "exec_status_counts": {
+     "pred_error": 9,
+     "ok": 31
+    },
+    "extract_counts": {
+     "ok_fence": 40
+    },
+    "truncated": 0,
+    "extract_disagrees_with_runner": 0
+   },
+   "ge4b": {
+    "n_scored": 40,
+    "ex": 0.1,
+    "ex_ci95": [
+     0.03957952868260638,
+     0.23051775227522298
+    ],
+    "n_correct": 4,
+    "valid_sql_rate": 0.625,
+    "exec_status_counts": {
+     "pred_error": 7,
+     "ok": 25,
+     "empty_pred": 8
+    },
+    "extract_counts": {
+     "ok_fence": 32,
+     "truncated": 8
+    },
+    "truncated": 23,
+    "extract_disagrees_with_runner": 0
+   },
+   "g12b": {
+    "n_scored": 40,
+    "ex": 0.225,
+    "ex_ci95": [
+     0.12316091323540743,
+     0.37503096742310027
+    ],
+    "n_correct": 9,
+    "valid_sql_rate": 0.825,
+    "exec_status_counts": {
+     "pred_error": 6,
+     "ok": 33,
+     "empty_pred": 1
+    },
+    "extract_counts": {
+     "ok_fence": 39,
+     "truncated": 1
+    },
+    "truncated": 5,
+    "extract_disagrees_with_runner": 0
+   }
+  },
+  "q7b_vs_q14b": {
+   "shared": 40,
+   "discordant": 6,
+   "discordance": 0.15,
+   "q14b_only": 4,
+   "q7b_only": 2,
+   "note": "pilot discordance; the preregistration updates the 6 point margin as a recorded Deviation only if it exceeds 0.40"
+  },
+  "merge_report": {
+   "q7b": {
+    "files": [
+     "05-runs/colab-pilot-c/out/pilot_out/gen_q7b.jsonl"
+    ],
+    "rows_read": 40,
+    "error_rows": 0,
+    "duplicate_same": 0,
+    "duplicate_conflict": 0,
+    "usable": 40
+   },
+   "q14b": {
+    "files": [
+     "05-runs/colab-pilot-c/out/pilot_out/gen_q14b.jsonl"
+    ],
+    "rows_read": 40,
+    "error_rows": 0,
+    "duplicate_same": 0,
+    "duplicate_conflict": 0,
+    "usable": 40
+   },
+   "ge4b": {
+    "files": [
+     "05-runs/colab-pilot-d/20261126-114426-pilot-s1-d/gen_ge4b.jsonl"
+    ],
+    "rows_read": 40,
+    "error_rows": 0,
+    "duplicate_same": 0,
+    "duplicate_conflict": 0,
+    "usable": 40
+   },
+   "g12b": {
+    "files": [
+     "05-runs/colab-pilot-c/out/pilot_out/gen_g12b.jsonl",
+     "05-runs/colab-pilot-d/20261126-114426-pilot-s1-d/gen_g12b.jsonl"
+    ],
+    "rows_read": 42,
+    "error_rows": 2,
+    "duplicate_same": 0,
+    "duplicate_conflict": 0,
+    "usable": 40
+   }
+  }
+ }
+}

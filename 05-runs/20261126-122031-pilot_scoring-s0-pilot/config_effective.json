@@ -1,0 +1,41 @@
+{
+ "database_ids_checked": [
+  "california_schools",
+  "card_games",
+  "codebase_community",
+  "debit_card_specializing",
+  "european_football_2",
+  "financial",
+  "formula_1",
+  "student_club",
+  "superhero",
+  "thrombosis_prediction",
+  "toxicology"
+ ],
+ "db_root": "<local path>",
+ "device": "cpu",
+ "experiment": "text-to-sql-size-ladder",
+ "gold": "data/baseline_inference__mini_dev_sqlite.jsonl",
+ "kind": "pilot_scoring",
+ "platform": "mac",
+ "scorer": "src/score.py strict EX, timeout 120.0",
+ "scorer_sha256": {
+  "extract.py": "8ff4242b80bbb0e1fd76d72ae8b35c30cb48d63380818e0cd2088484ac60e550",
+  "pilot_score.py": "43fd219ca1b1df1feaceb4b0676578538f1b07100d716f82073b0b3b6762405b",
+  "score.py": "e69d72be2d82e5990bf519da256fdcfad6478bdb109ca7f3c3f18571002cc273"
+ },
+ "seeds": [
+  0
+ ],
+ "selection_files_sha256": {
+  "03-plan/main-run-selection.json": "bb94c99998153019f5080d8c8c6ec55f0ce0eb8103d8ba4ef8877d2c7383a903",
+  "03-plan/pilot-d-cu-measurements.json": "44ccfbb18fbce372c32a42fabfb69cd6f7cc93014e3bb6e88e48ef4eae204e63"
+ },
+ "sources": [
+  "q7b=05-runs/colab-pilot-c/out/pilot_out/gen_q7b.jsonl",
+  "q14b=05-runs/colab-pilot-c/out/pilot_out/gen_q14b.jsonl",
+  "ge4b=05-runs/colab-pilot-d/20261126-114426-pilot-s1-d/gen_ge4b.jsonl",
+  "g12b=05-runs/colab-pilot-c/out/pilot_out/gen_g12b.jsonl",
+  "g12b=05-runs/colab-pilot-d/20261126-114426-pilot-s1-d/gen_g12b.jsonl"
+ ]
+}

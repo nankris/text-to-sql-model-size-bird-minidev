@@ -1,0 +1,290 @@
+{
+ "experiment": "text-to-sql-size-ladder",
+ "kind": "pilot",
+ "continuation": 1,
+ "label": "colab-pilot-d",
+ "platform": "colab",
+ "device": "cuda",
+ "seed": 1,
+ "pilot_n": 40,
+ "config_name": "pilot_d.yaml",
+ "config_sha256": "fb39293df95c84c16f745f9ec05f27331adc8270f9047e6903a1be4eb9b9faa8",
+ "git": {
+  "commit": "73f72d1697f672fa0d0d98a05870ad5fd7f60e1a",
+  "dirty": false
+ },
+ "plan_sha256": "600ad542ab8fb3b1f46e32841b41aa34a0b6f1da0fe27214bf2af90caebc1e97",
+ "continuation_plan_sha256": "31ede7b81a491a007fe1c290d5453a18a46bdb6246472298b4be13be16d3f10b",
+ "approval_original": "APPROVED-BY-HARI: 2026-11-23 09:02 IST via CLI / CLI: \"go both\"",
+ "approval_continuation": "APPROVED-BY-HARI: 2026-11-25 06:17 IST via CLI / CLI: \"Approve everything\" \u2014 continuation 1 (pilot d).",
+ "dry_run": false,
+ "missing_review_files": [],
+ "expected_sha256": {
+  "ge4b": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+  "g12b": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42"
+ },
+ "active_models": [
+  "ge4b",
+  "g12b"
+ ],
+ "budget_schedule": {
+  "steps": [
+   {
+    "model": "ge4b",
+    "start_s": 180,
+    "gen_window_closes_s": 1640,
+    "next_model_starts_s": 1910
+   },
+   {
+    "model": "g12b",
+    "start_s": 1910,
+    "gen_window_closes_s": 2480,
+    "next_model_starts_s": 2480
+   }
+  ],
+  "sum_s": 2480,
+  "soft_deadline_s": 2520,
+  "hard_deadline_s": 2760,
+  "slack_s": 40,
+  "ok": true
+ },
+ "reviewed_inputs": {
+  "sha256": "d4f8ffc6fe6c3335ec04a9c16f99d1db766c37f6688e6c6ea2fe6e1c2b180fa5",
+  "files": {
+   "03-plan/continuation-1-diagnosis.json": "c94ef36e135007803d5a2d930dc868137c5432593b36da904588f3f04a0bfe7b",
+   "03-plan/continuation-1-projection.json": "89df6b9803d2cd2408f5a9c50473c84d50f6cfd298b38d7ad06bf84d10604c29",
+   "03-plan/continuation-1.md": "31ede7b81a491a007fe1c290d5453a18a46bdb6246472298b4be13be16d3f10b",
+   "03-plan/pilot-d-cu-measurements.template.json": "05c43b439dccdf7ba20d2521b55a51e2eabd5e8732aa649885e029457f48bba0",
+   "03-plan/preregistration.md": "600ad542ab8fb3b1f46e32841b41aa34a0b6f1da0fe27214bf2af90caebc1e97",
+   "04-review/approval.md": "871ec0f7bbc7d4e2009d5720245c214814f4e119531ecb99ce597472e88e5ff7",
+   "04-review/continuation-1-opus-review.md": "a25340c33d744752b72691f5295524db62b04a741e0e5015a793383e68d88f0f",
+   "04-review/continuation-1-response.md": "92ff80f0f9323eff3da71c937352117bb64d724cc4e96dc210c2e68c1a757744",
+   "04-review/continuation-1-reviewer-round1-REVISE.md": "5aa60c9264f6dd42580d46fa77d3bb1528e201f63cc2db2f774f674cddfab58f",
+   "04-review/continuation-1-skeptic-round1-REVISE.md": "5f19d8059c070b46436bd9be17d9e8ba1b90a49b865ddf3835c37d02b112197b",
+   "04-review/history/continuation-1-reviewer-round2-bound-to-HEAD-70834c9.md": "58bf722dda853ec9db9ba1f4704f464dab15d78e610744f7820812433a6e4cc5",
+   "04-review/history/continuation-1-reviewer-wt-r1-PASS-stale-binding.md": "5cf08fa25fcbbbd224fabb9587a1b5635bd6a10b80f16dde1796a7576f02406f",
+   "04-review/history/continuation-1-skeptic-round2-bound-to-HEAD-70834c9.md": "471ac4b86795d873b84b70959702c80dceeb0d1d45d73b2500ac6ed593295661",
+   "04-review/history/continuation-1-skeptic-wt-r1-REVISE.md": "4142ba1601908edcff6aea2711ccb7bfafd5d3fc89ca335d00c373950bb676db",
+   "04-review/reviewer.md": "df7131e7e0f1c519254305411bab79b8d76e293ef7e47bd4846e6e85454e850b",
+   "04-review/revisions.md": "c862c81e3d743201bd0ebdd836b10ec5bd2d921a1c2cc81b2a2ab9e8a4a54626",
+   "04-review/skeptic.md": "6f4ca814aa134006411f25eb8de42dfd7a01e190a0963e86a4a92f1af5151d9c",
+   "05-runs/colab-pilot-c/cell.txt": "1ff2681193c418296b7beb2082371bd9a5ac4ad53ca4a04aa219cb374a9e4104",
+   "05-runs/colab-pilot-c/completion.png": "18d56cefcf58c28dd6429dff3dcb4ab9373022016b263ff872c7eb4755e153be",
+   "05-runs/colab-pilot-c/header.json": "6e28cbe0f68713f2470e0faa7cce220e9657bcf925789778cf7649706ae42bf2",
+   "05-runs/colab-pilot-c/metrics.json": "060feb390f6ab9582bbaefe258eb50b952bc2005cbf04756950ff587b0b6362a",
+   "05-runs/colab-pilot-c/out/partial.zip": "ce6101fd1c264f242869bc3e2910641eb0bf879b972111f30000478e9cc26004",
+   "05-runs/colab-pilot-c/out/pilot_out/gen_g12b.jsonl": "b6fa4ba9e1d56f760af083c1b160905a10a515354bfc48c269ccde294fe8c81b",
+   "05-runs/colab-pilot-c/out/pilot_out/gen_q14b.jsonl": "bb7885d1b01d4f9f34aa0f270944fea3787e8e9f37222fc386646d926dbd9a54",
+   "05-runs/colab-pilot-c/out/pilot_out/gen_q7b.jsonl": "3e52606c320863db5dc138301c146a83f68ad1633b25a41d339ad67d3513c81e",
+   "05-runs/colab-pilot-c/out/pilot_out/llama_server_help.txt": "321051e616c78190a53329db847770636f31a42b92fddd0e19cce3d7d7c0ee59",
+   "05-runs/colab-pilot-c/out/pilot_out/pilot.json": "5047f4f7c8f8d7b81905490483f6bd00717561391e00a43a4c8000170b8a9ea5",
+   "05-runs/colab-pilot-c/out/pilot_out/pip_freeze.txt": "a6eebfff272109bc4732b72d4bb1a0892d73e3db37c8f35d3afd7f32dcff0b80",
+   "05-runs/colab-pilot-c/out/pilot_out/rendered_g12b.txt": "c52e3272f94178890943202121da35541e00031b4a145d742b2a63e4f5d12d10",
+   "05-runs/colab-pilot-c/out/pilot_out/rendered_q14b.txt": "c1a182cad430e805e5008897a2c3f6c368fa33c9b3544bb7eac255db7a7ecf34",
+   "05-runs/colab-pilot-c/out/pilot_out/rendered_q7b.txt": "c1a182cad430e805e5008897a2c3f6c368fa33c9b3544bb7eac255db7a7ecf34",
+   "05-runs/colab-pilot-c/out/pilot_out/server_g12b.log": "a8a1840e2b7576743a17b3f2ea36d50bf89d5a3bfc8c99e2bfa383375cd8b4c1",
+   "05-runs/colab-pilot-c/out/pilot_out/server_ge4b.log": "e2ecac30ee372b387eb9823e8a6d32d8de4bc2777c594434d7167a137b34b41a",
+   "05-runs/colab-pilot-c/out/pilot_out/server_q14b.log": "9bee95ed9192c889b5ccd118da438913636780e0d467ae79a5e6d74636a5b1ea",
+   "05-runs/colab-pilot-c/out/pilot_out/server_q7b.log": "40c01184b1eab98342d140d35eae3651c0d9627006ef5dc04d2ff21150c7d227",
+   "05-runs/colab-pilot-c/out/pilot_out/smi_g12b.csv": "9eca236712f21c9da213bab3ccb84def0c4df77e64b6ceebea5564c0cf7e3445",
+   "05-runs/colab-pilot-c/out/pilot_out/smi_ge4b.csv": "804aba61ad078083f59dcaceb27465ff4699f9a32dac6c038f525913dc246982",
+   "05-runs/colab-pilot-c/out/pilot_out/smi_q14b.csv": "5cdb5155dc5d646e170936295974884c94d8a6418fc07b364c74c91caec42b9f",
+   "05-runs/colab-pilot-c/out/pilot_out/smi_q7b.csv": "c13ac980a787394eef3e4563881ce7c09edc4a85679bb0fc113197fd612f2856",
+   "05-runs/colab-pilot-c/out/pilot_v2.log": "6d283df19bb7fb9ef7392ee386afd269e3d1ff79ba6cf08a4265beb587058a66",
+   "05-runs/colab-pilot-c/run.json": "a2267bfa40afdd4f94b33b999b807d16a3b4c8dc2fb6e08bea6caf0f55d30b3f",
+   "05-runs/colab-pilot-c/script_embedded.py": "252e640108e589b040dc07f735ba912b9f41c25a8dd2f212ae039a504e482656",
+   "05-runs/colab-pilot-c/summary.md": "7059ead4a8c843ecc17d5a0317bdb090c5a07cf57058279c746fa54dc9ff8727",
+   "06-analysis/analysis.md": "460a28dad94f5c09d435f8a5b8175d90d51e24e28af4eaa1e487c982bd48cdb5",
+   "06-analysis/analyze.py": "28d2a395ffeb248e70ab9a74839670485c45b892cb6113c5db2c77974f503c38",
+   "06-analysis/continuation-1-pytest.txt": "f2f4850ae5cd797c99f3f72232fb7a1ed433e8f20b880e99b5cdd23d3915b3a5",
+   "06-analysis/figures/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "06-analysis/stats.py": "33c02205365eea67099fbbb850159c924b495e58545dd127bbb0812d26aa5bc1",
+   "06-analysis/tables/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "configs/full.yaml": "6e109654521c38065e57591112fce09ccbc39365cd3cc714459508acf2fb1c6a",
+   "configs/pilot.yaml": "12761d1ad44237f9e26221c76b9e8c803729eec052ed6dafdff26b3ec763ed2d",
+   "configs/pilot_d.yaml": "fb39293df95c84c16f745f9ec05f27331adc8270f9047e6903a1be4eb9b9faa8",
+   "data/archive__bird_mini_dev_2025-07-04__data__mini_dev_sqlite-00000-of-00001.json": "88ceb0710163cae46a256ecea8f0a8c98286599530b60587fda5c3cfe57d45d2",
+   "data/changed_ids.json": "2d0f2158e924e7b2523220ddd9d9fe2ebbb42e7ecb1394580c9b93c3f225d6d6",
+   "data/harness_gates.json": "730262bf27cf1400a0465cf3f654ab57c85a00680a32c89a4d7d3ce4a863e278",
+   "data/prompt_stats.json": "b884dbf35219fafe01b5071536a66bcf3b5f46001df2542ea452f2e665efcc27",
+   "data/schemas_sqlite.json": "5176e324a72e80a8a37a12285596d123e0ba6c310dceaa9f13a1e413ee88ff5b",
+   "pyproject.toml": "31726e152745ee41a04988da82de096fb9adbc87b4024bab6a415f44a2f6b721",
+   "src/build_colab_v2.py": "7493a55644a1853355f49cceea61adc8e6bae1f3a2e2e0e8cd27370d0920078d",
+   "src/build_colab_v3.py": "0b4d3a337fa530c7d0f96271b79423ee3d76fa6fc59aa1ea720d3f08601283b4",
+   "src/build_d3.py": "83435215160829f457c6fe278a16c1e2a34bb2c1632ad7fd5b036fee8f297bf7",
+   "src/colab_cdp.py": "3cf0b950e0da969a56d81c1232de5b1780a9682cb38a16776abc6c63e9516cdf",
+   "src/colab_pilot.py": "151a0368edd9ab88380bb512c557bed97d66ac6b4afaf19453a242aa37d311dc",
+   "src/colab_pilot_v2.py": "fa2c44fb4654d40878b7123a006fc4a4aeaead6b73d4cf70a211b23749bd50e8",
+   "src/colab_pilot_v3.py": "ff3b53517f5fdd16d1c97f0f58119d4418246bd573c8c1a7e9d244539dfb9af1",
+   "src/diagnose_pilot_c.py": "cf498a4c0af9820e1844d67f1e64584b77bc309de3fdfd2ced3bcf092da3b296",
+   "src/expkit.py": "c4721a16b524d9e352db314b93b67e4807ba82153b2164f9374ca25dea0a6e84",
+   "src/extract.py": "8ff4242b80bbb0e1fd76d72ae8b35c30cb48d63380818e0cd2088484ac60e550",
+   "src/fake_llama_server.py": "4434a58488161796c5e1a50d2a2d0ed814095176e3138a7949c26a1bef5919f4",
+   "src/harness_gates.py": "e3be714e869b9c61e52309567cfb26d0d9c96149bd2f3970fefdedc70e93d08a",
+   "src/operator_wall_timer.py": "b146b153c4c60f43411131bd1748bea94328fbdafd3d9f27011bcd449108c7da",
+   "src/pilot_score.py": "43fd219ca1b1df1feaceb4b0676578538f1b07100d716f82073b0b3b6762405b",
+   "src/project_main_run.py": "e0cc2b135438a980b23923d0b7b6413e60305e31d33efbca811b325564f385b1",
+   "src/prompt_stats.py": "32212d7b036e4860ae378bd017028ca239c635d17ec5a6b78d710165819b76b4",
+   "src/report_colab_pilot.py": "f2a0e4aff05912f4b8b01b6c8580856d7c8055cb9cddad870cb498b58ebaa35b",
+   "src/report_partial_pilot_c.py": "41cadebf56221848c1ae43fd7bf409412606a17102be8a1d4720c65a54e8be6f",
+   "src/run.py": "ef749dbcdde88de149c82ee0c1591688cc12edfd6362e1261efdd316a7f3ab53",
+   "src/score.py": "e69d72be2d82e5990bf519da256fdcfad6478bdb109ca7f3c3f18571002cc273",
+   "src/select_main_run.py": "6353239d0a5a5f9cf3a7e720a8fed9956f3889fc8a147b625e58ea32d870d572",
+   "src/test_extract.py": "e52b0d316a67b2a094e9f389567e6015dfcba1af07d31a5a391b5ba7b085fc76",
+   "src/vendor/evaluation_ex.py": "da1bbcd4530be83692d7c650c814ea9704bb710d0c953eb75d02ccb38233cf89",
+   "src/vendor/evaluation_utils.py": "f6943d249caac5aeaef9bce21d43dbf29dcef85a0c965a76df032a9542f308bf",
+   "tests/conftest.py": "6dcea1958212723c4275c8bea8575f59e7c7719244ac934e587cc0867954424e",
+   "tests/test_cpu_readiness.py": "3a41220b8b54d2f226b3d10096523fece221f781aef0b9deb744b92f83340e70",
+   "tests/test_operator_wall_timer.py": "133bac57bb350f0535cfeab5a777a70985cf2852f160ae28716886f768fa4538",
+   "tests/test_review_guard.py": "39d206a6e22d2846ae72970f20da33f8aca2a6f3f78fa8644b0cd91e431d034a",
+   "tests/test_runner_v3.py": "24b0f3630a43f83b9624aef54331ae3bbed98c513faf57961eabcce37f1bd93e",
+   "tests/test_select_and_score.py": "4eff405a3c317acdda483a76066e9a744942f1d2c3c1cb7ab62d90bfdd8e0287",
+   "uv.lock": "c1653b9b85514912ba524766d33d2700538d74a1e9ff8835a4d7784e3b7b8259"
+  }
+ },
+ "review_evidence": {
+  "continuation-1-skeptic.md": {
+   "sha256": "bb8d42d3cef722e6ed60d7f46cd5f7c2bb2146246a5432dae8d4e6644d3499b0",
+   "verdict": "PASS",
+   "reviewed_inputs_sha256": "d4f8ffc6fe6c3335ec04a9c16f99d1db766c37f6688e6c6ea2fe6e1c2b180fa5"
+  },
+  "continuation-1-reviewer.md": {
+   "sha256": "3e109243c37fb2dc85be22aa2423d86ba009a733b9e83befefbb4de107f03d6d",
+   "verdict": "PASS",
+   "reviewed_inputs_sha256": "d4f8ffc6fe6c3335ec04a9c16f99d1db766c37f6688e6c6ea2fe6e1c2b180fa5"
+  }
+ },
+ "built_ist": "2026-11-26 11:32:09 IST",
+ "builder_sha256": "0b4d3a337fa530c7d0f96271b79423ee3d76fa6fc59aa1ea720d3f08601283b4",
+ "prompt": {
+  "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/mini_dev_sqlite.jsonl",
+  "sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef"
+ },
+ "assets": {
+  "llama": {
+   "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12648/llama-b12648-bin-ubuntu-cuda-12.8-x64.tar.gz",
+   "sha256": "6b801ba0f920448edb87015d6f34e674f31d738cf2eb43769190315b646028e3"
+  },
+  "cudart": {
+   "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12648/cudart-llama-b12648-bin-ubuntu-cuda-12.8-x64.tar.gz",
+   "sha256": "9a882bed2dfe05df7e6f4e50b41d4fba605b48a8df2283a8010bcc8dbc74196c"
+  }
+ },
+ "ports": [
+  18080,
+  18081,
+  18082,
+  18083
+ ],
+ "budget": {
+  "script_deadline_s": 2760,
+  "runtime_wall_cap_s": 3600,
+  "cu_cap_pilot_d": 2.0,
+  "request_timeout_s": 240,
+  "setup_s": 180,
+  "teardown_s": 30,
+  "engine_s": 150,
+  "min_left_to_start_model_s": 240,
+  "poll_s": 3,
+  "health_poll_s": 2,
+  "watchdog_poll_s": 5,
+  "require_gpu": true,
+  "models": {
+   "q7b": {
+    "download_wait_s": 240,
+    "load_s": 300,
+    "gen_s": 900
+   },
+   "q14b": {
+    "download_wait_s": 240,
+    "load_s": 300,
+    "gen_s": 1500
+   },
+   "ge4b": {
+    "download_wait_s": 120,
+    "load_s": 240,
+    "gen_s": 1100
+   },
+   "g12b": {
+    "download_wait_s": 60,
+    "load_s": 150,
+    "gen_s": 360
+   }
+  }
+ },
+ "expected_question_ids": [
+  13,
+  16,
+  41,
+  60,
+  61,
+  66,
+  67,
+  101,
+  116,
+  122,
+  129,
+  131,
+  146,
+  148,
+  160,
+  189,
+  194,
+  199,
+  218,
+  220,
+  223,
+  236,
+  250,
+  260,
+  262,
+  307,
+  349,
+  363,
+  384,
+  392,
+  396,
+  404,
+  409,
+  416,
+  441,
+  443,
+  449,
+  481,
+  487,
+  495
+ ],
+ "script_sha256": "65968ecfaad5ec1548ff373e88f73e3ee18e4321be2c03ba05175aaec772fb2b",
+ "cell_chars": 72779,
+ "resume": {
+  "q7b": {
+   "source_file": "05-runs/colab-pilot-c/out/pilot_out/gen_q7b.jsonl",
+   "source_sha256": "3e52606c320863db5dc138301c146a83f68ad1633b25a41d339ad67d3513c81e",
+   "rows_total": 40,
+   "rows_error": 0,
+   "n_done": 40
+  },
+  "q14b": {
+   "source_file": "05-runs/colab-pilot-c/out/pilot_out/gen_q14b.jsonl",
+   "source_sha256": "bb7885d1b01d4f9f34aa0f270944fea3787e8e9f37222fc386646d926dbd9a54",
+   "rows_total": 40,
+   "rows_error": 0,
+   "n_done": 40
+  },
+  "g12b": {
+   "source_file": "05-runs/colab-pilot-c/out/pilot_out/gen_g12b.jsonl",
+   "source_sha256": "b6fa4ba9e1d56f760af083c1b160905a10a515354bfc48c269ccde294fe8c81b",
+   "rows_total": 37,
+   "rows_error": 2,
+   "n_done": 35
+  }
+ },
+ "embedded_file_sha256": {
+  "src/expkit.py": "c4721a16b524d9e352db314b93b67e4807ba82153b2164f9374ca25dea0a6e84",
+  "04-review/approval.md": "871ec0f7bbc7d4e2009d5720245c214814f4e119531ecb99ce597472e88e5ff7",
+  "configs/pilot_d.yaml": "fb39293df95c84c16f745f9ec05f27331adc8270f9047e6903a1be4eb9b9faa8",
+  "04-review/continuation-1-skeptic.md": "bb8d42d3cef722e6ed60d7f46cd5f7c2bb2146246a5432dae8d4e6644d3499b0",
+  "04-review/continuation-1-reviewer.md": "3e109243c37fb2dc85be22aa2423d86ba009a733b9e83befefbb4de107f03d6d",
+  "04-review/continuation-1-response.md": "92ff80f0f9323eff3da71c937352117bb64d724cc4e96dc210c2e68c1a757744"
+ }
+}

@@ -1,0 +1,142 @@
+{
+  "run_id": "colab-pilot-a",
+  "kind": "pilot",
+  "status": "blocked_runtime_deleted",
+  "record_type": "legacy_metadata_recovery",
+  "generated_by": "src/report_colab_pilot.py",
+  "expkit_managed": false,
+  "not_an_expkit_run": true,
+  "recovered_on": "2026-11-23",
+  "provenance": "Retrospective recovery from saved evidence and Hari's report, not run instrumentation",
+  "start": "2026-11-23 09:37 IST, launch record, minute precision",
+  "end": "2026-11-23T10:39:00+05:30",
+  "wall_s": null,
+  "seed": null,
+  "seed_note": "Source used default_rng(1) for pilot selection; global seeding and expkit invocation not evidenced",
+  "config_path": null,
+  "config_sha256": null,
+  "config_note": "Legacy inline config, not configs/pilot.yaml (that config is CPU/Mac, not CUDA/Colab)",
+  "git": {
+    "runtime_commit": null,
+    "local_pre_repair_commit": "418ce962af727dba4c70a26df2e077ea174e3013"
+  },
+  "submitted_script": "src/colab_pilot.py sha256 fc2205edd1211b45225c8ba87226cd90e6b4a6e4cfa6dfd8dea46905ec1f02f5 (verified on the VM)",
+  "pre_repair_driver_sha256": "eb17061ffa32ca4f9f9c0b28fdb46a7941cde3193b37fe06bd0a2ba1ff74e33e",
+  "submission_note": "Launch and later local driver hashes differ; relaunch sequence not independently recovered",
+  "env": {
+    "scope": "partial observed remote environment, NOT a full freeze",
+    "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+    "cpu_count": 2,
+    "observed_package_pins": [
+      "huggingface_hub==1.33.0",
+      "numpy==2.4.6"
+    ],
+    "llama_commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+    "python": null,
+    "cuda_toolkit": null,
+    "cmake": null,
+    "host_compiler": null
+  },
+  "diagnostic_earlier_attempt": {
+    "started": "2026-11-23 04:13:31 UTC",
+    "prompt_sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+    "prompt_sha_ok": true,
+    "pilot_question_ids": [
+      13,
+      16,
+      41,
+      60,
+      61,
+      66,
+      67,
+      101,
+      116,
+      122,
+      129,
+      131,
+      146,
+      148,
+      160,
+      189,
+      194,
+      199,
+      218,
+      220,
+      223,
+      236,
+      250,
+      260,
+      262,
+      307,
+      349,
+      363,
+      384,
+      392,
+      396,
+      404,
+      409,
+      416,
+      441,
+      443,
+      449,
+      481,
+      487,
+      495
+    ],
+    "pip_hf": [
+      "huggingface_hub==1.33.0",
+      "numpy==2.4.6"
+    ],
+    "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+    "nproc": 2,
+    "llama_commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+    "build": {
+      "ok": false,
+      "sec": 63.3
+    },
+    "fatal": "llama.cpp build failed"
+  },
+  "diagnostic_warning": "JSON started/build.sec belong to an earlier attempt; later compiler tail is separate. 63.3 s is not total build or runtime time.",
+  "data": {
+    "revision": "5b256b5a9c17478f06ed6912612e9a14d17065c8",
+    "prompt_sha256": "b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef",
+    "prompt_sha_ok_reported": true
+  },
+  "approval": {
+    "historical_reference": "04-review/approval.md (go both, 2026-11-23 09:02 IST)",
+    "current_scope": "CPU only report/repair; no new runtime"
+  },
+  "metrics": {
+    "report_kind": "operational_budget_only_not_stage6",
+    "launch_to_deletion_minutes": 62.0,
+    "time_precision": "minute endpoints, not process or billing telemetry",
+    "original_pilot_limit_minutes": 48.0,
+    "overrun_minutes": 14.0,
+    "displayed_account_cu_before": "192.01",
+    "displayed_account_cu_after": "190.83",
+    "displayed_account_cu_delta": "1.18",
+    "cu_attribution": "displayed account delta, not independently attributed invoice",
+    "displayed_usage_cu_per_hour_approximately": "0",
+    "displayed_active_sessions": 0,
+    "latest_saved_compile_progress_percent": 47,
+    "snapshot_gpu_memory_mib": 0,
+    "snapshot_gpu_utilization_percent": 0,
+    "predictions": 0,
+    "sql_accuracy": null,
+    "prefill_tokens_per_second": null,
+    "decode_tokens_per_second": null,
+    "full_run_n": null,
+    "uncertainty": "No scientific estimates, effect sizes or CIs: zero predictions, sparse operational snapshots only"
+  },
+  "sources_sha256": {
+    "05-runs/colab-pilot-a/launch.json": "30f401ae15238c2b53ed78f464e5262aad080caa566f68b949d9314ebe09871d",
+    "05-runs/colab-pilot-a/observations.json": "50ca699f5c7ca4c15bad1082db6c9333b033b3627ff4c3d767c3885444a53fc2",
+    "05-runs/colab-pilot-a/diagnostics-at-stop.txt": "6654807dc20070d79037c42056e743178a4111c249334ea0f16d64d95707f90b",
+    "logs/2026-11-23-colab-resources-runtime-deleted.png": "38b71b5e469bb47b0a421867cc925403db545dd8fff4838552e595d77b6bb2df"
+  },
+  "limitations": [
+    "No complete remote output archive, full remote environment freeze or continuous telemetry recovered",
+    "GPU zero readings are a snapshot, not continuous utilization or proof of no billing",
+    "No successful pilot; no stage 5 or stage 6 pass; full run n undecided"
+  ]
+}

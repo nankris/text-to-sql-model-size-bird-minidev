@@ -1,0 +1,22 @@
+{
+  "report_kind": "operational_budget_only_not_stage6",
+  "launch_to_deletion_minutes": 62.0,
+  "time_precision": "minute endpoints, not process or billing telemetry",
+  "original_pilot_limit_minutes": 48.0,
+  "overrun_minutes": 14.0,
+  "displayed_account_cu_before": "192.01",
+  "displayed_account_cu_after": "190.83",
+  "displayed_account_cu_delta": "1.18",
+  "cu_attribution": "displayed account delta, not independently attributed invoice",
+  "displayed_usage_cu_per_hour_approximately": "0",
+  "displayed_active_sessions": 0,
+  "latest_saved_compile_progress_percent": 47,
+  "snapshot_gpu_memory_mib": 0,
+  "snapshot_gpu_utilization_percent": 0,
+  "predictions": 0,
+  "sql_accuracy": null,
+  "prefill_tokens_per_second": null,
+  "decode_tokens_per_second": null,
+  "full_run_n": null,
+  "uncertainty": "No scientific estimates, effect sizes or CIs: zero predictions, sparse operational snapshots only"
+}

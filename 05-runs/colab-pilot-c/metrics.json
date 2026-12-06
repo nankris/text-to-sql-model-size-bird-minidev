@@ -1,0 +1,91 @@
+{
+  "kind": "incomplete_operational_pilot_not_stage6",
+  "status": "hard_deadline_runtime_deleted",
+  "full_run_authorized_by_pilot": false,
+  "stage5_pass": false,
+  "reason": "48 minute deadline hit before all four models completed; no SQL execution scoring",
+  "expkit_managed": false,
+  "provenance_note": "Script embeds git/config/plan/approval hashes and records environment, but does not invoke src/expkit.py. Repair before another run.",
+  "started_utc": "2026-11-23 17:46:20",
+  "elapsed_s": 2880.2,
+  "runtime_deleted_ist": "2026-11-24 00:25 approximately",
+  "cu_balance_after": 187.44,
+  "cu_note": "Displayed account balance, not run attributed. Another project session glimmer_runner.ipynb was active.",
+  "models": {
+    "q7b": {
+      "saved_rows": 40,
+      "completed_model_record": true,
+      "extract_counts": {
+        "ok_fence": 40
+      },
+      "finish_counts": {
+        "stop": 40
+      },
+      "n": 40,
+      "gen_wall_sec": 612.1,
+      "load_sec": 138.3,
+      "decode_tps_mean": 20.192916626243623,
+      "prefill_tps_mean": 1057.413644975329,
+      "peak_vram_mib": 5351,
+      "overflow": 0
+    },
+    "q14b": {
+      "saved_rows": 40,
+      "completed_model_record": true,
+      "extract_counts": {
+        "ok_fence": 40
+      },
+      "finish_counts": {
+        "stop": 40
+      },
+      "n": 40,
+      "gen_wall_sec": 1056.4,
+      "load_sec": 42.0,
+      "decode_tps_mean": 10.000933319684433,
+      "prefill_tps_mean": 521.62647832988,
+      "peak_vram_mib": 11489,
+      "overflow": 0
+    },
+    "g12b": {
+      "saved_rows": 37,
+      "completed_model_record": false,
+      "extract_counts": {
+        "": 0,
+        "ok_fence": 35
+      },
+      "finish_counts": {
+        "": 0,
+        "length": 3,
+        "stop": 32
+      }
+    },
+    "ge4b": {
+      "saved_rows": 0,
+      "completed_model_record": false,
+      "extract_counts": {},
+      "finish_counts": {}
+    }
+  },
+  "sql_accuracy": null,
+  "sources_sha256": {
+    "out/partial.zip": "ce6101fd1c264f242869bc3e2910641eb0bf879b972111f30000478e9cc26004",
+    "out/pilot_out/gen_g12b.jsonl": "b6fa4ba9e1d56f760af083c1b160905a10a515354bfc48c269ccde294fe8c81b",
+    "out/pilot_out/gen_q14b.jsonl": "bb7885d1b01d4f9f34aa0f270944fea3787e8e9f37222fc386646d926dbd9a54",
+    "out/pilot_out/gen_q7b.jsonl": "3e52606c320863db5dc138301c146a83f68ad1633b25a41d339ad67d3513c81e",
+    "out/pilot_out/llama_server_help.txt": "321051e616c78190a53329db847770636f31a42b92fddd0e19cce3d7d7c0ee59",
+    "out/pilot_out/pilot.json": "5047f4f7c8f8d7b81905490483f6bd00717561391e00a43a4c8000170b8a9ea5",
+    "out/pilot_out/pip_freeze.txt": "a6eebfff272109bc4732b72d4bb1a0892d73e3db37c8f35d3afd7f32dcff0b80",
+    "out/pilot_out/rendered_g12b.txt": "c52e3272f94178890943202121da35541e00031b4a145d742b2a63e4f5d12d10",
+    "out/pilot_out/rendered_q14b.txt": "c1a182cad430e805e5008897a2c3f6c368fa33c9b3544bb7eac255db7a7ecf34",
+    "out/pilot_out/rendered_q7b.txt": "c1a182cad430e805e5008897a2c3f6c368fa33c9b3544bb7eac255db7a7ecf34",
+    "out/pilot_out/server_g12b.log": "a8a1840e2b7576743a17b3f2ea36d50bf89d5a3bfc8c99e2bfa383375cd8b4c1",
+    "out/pilot_out/server_ge4b.log": "e2ecac30ee372b387eb9823e8a6d32d8de4bc2777c594434d7167a137b34b41a",
+    "out/pilot_out/server_q14b.log": "9bee95ed9192c889b5ccd118da438913636780e0d467ae79a5e6d74636a5b1ea",
+    "out/pilot_out/server_q7b.log": "40c01184b1eab98342d140d35eae3651c0d9627006ef5dc04d2ff21150c7d227",
+    "out/pilot_out/smi_g12b.csv": "9eca236712f21c9da213bab3ccb84def0c4df77e64b6ceebea5564c0cf7e3445",
+    "out/pilot_out/smi_ge4b.csv": "804aba61ad078083f59dcaceb27465ff4699f9a32dac6c038f525913dc246982",
+    "out/pilot_out/smi_q14b.csv": "5cdb5155dc5d646e170936295974884c94d8a6418fc07b364c74c91caec42b9f",
+    "out/pilot_out/smi_q7b.csv": "c13ac980a787394eef3e4563881ce7c09edc4a85679bb0fc113197fd612f2856",
+    "out/pilot_v2.log": "6d283df19bb7fb9ef7392ee386afd269e3d1ff79ba6cf08a4265beb587058a66"
+  }
+}

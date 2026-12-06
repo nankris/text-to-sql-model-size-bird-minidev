@@ -1,0 +1,66 @@
+# Pilot d (continuation 1) config. Prospective, written 2026-11-24 before any GPU use.
+# Plan: 03-plan/continuation-1.md. Only runner behaviour differs from pilot c; nothing scientific changed.
+experiment: text-to-sql-size-ladder
+kind: pilot
+continuation: 1
+label: colab-pilot-d
+device: cuda
+platform: colab
+seeds: [1]
+pilot_n: 40
+config_name: pilot_d.yaml
+data:
+  prompt:
+    url: https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/baseline_inference/mini_dev_sqlite.jsonl
+    sha256: b060ee9cb69be62a052f5e40367afeb2cf08f345f15ca318fd9a0f9bf52d53ef
+  ids: sorted numpy default_rng(1).choice(500, 40, replace=False), identical to pilot c (checked against pilot c pilot.json)
+engine:
+  release: b12648
+  commit: 44d50873b
+  flags: "-ngl 99 -c 16384 -np 2 -fa on --seed 1 --no-webui; Gemma adds --jinja --chat-template-kwargs {\"enable_thinking\": false}"
+  max_new_tokens: 1024
+  temperature: 0.0
+  top_k: 1
+  cache_prompt: false
+  assets:
+    llama:
+      url: https://github.com/ggml-org/llama.cpp/releases/download/b12648/llama-b12648-bin-ubuntu-cuda-12.8-x64.tar.gz
+      sha256: 6b801ba0f920448edb87015d6f34e674f31d738cf2eb43769190315b646028e3
+    cudart:
+      url: https://github.com/ggml-org/llama.cpp/releases/download/b12648/cudart-llama-b12648-bin-ubuntu-cuda-12.8-x64.tar.gz
+      sha256: 9a882bed2dfe05df7e6f4e50b41d4fba605b48a8df2283a8010bcc8dbc74196c
+ports: [18080, 18081, 18082, 18083]
+models:
+  - {id: q7b,  repo: Qwen/Qwen2.5-Coder-7B-Instruct-GGUF,  revision: 13fb94bfda8c8cf22497dc57b78f391a9acb426a, file: qwen2.5-coder-7b-instruct-q4_k_m.gguf}
+  - {id: q14b, repo: Qwen/Qwen2.5-Coder-14B-Instruct-GGUF, revision: d0a692ef765eefbf2fabb130b3cb2e8917e3d225, file: qwen2.5-coder-14b-instruct-q4_k_m.gguf}
+  # run order: ge4b first (40 questions, the main purpose of pilot d), then the g12b remainder (5 questions)
+  - {id: ge4b, repo: unsloth/gemma-4-E4B-it-GGUF,          revision: bfc15c382204943c3a8fff0c750b94ae2364d7a3, file: gemma-4-E4B-it-Q4_K_M.gguf, gemma: true}
+  - {id: g12b, repo: unsloth/gemma-4-12b-it-GGUF,          revision: fc034cfff751157913579611efad8462ac1be606, file: gemma-4-12b-it-Q4_K_M.gguf, gemma: true}
+resume:
+  source_run: 05-runs/colab-pilot-c
+  sources_sha256_from: 05-runs/colab-pilot-c/metrics.json
+  pilot_json: out/pilot_out/pilot.json
+  files:
+    q7b: out/pilot_out/gen_q7b.jsonl
+    q14b: out/pilot_out/gen_q14b.jsonl
+    g12b: out/pilot_out/gen_g12b.jsonl
+budget:
+  # Clock restart (Deviation in 03-plan/preregistration.md, approved by Hari 2026-11-25 06:17 IST): the script clock is 2760 s = 46 min < 0.8 h (2880 s).
+  # Budgeted sum (src/colab_pilot_v3.py worst_case_schedule, checked by the builder); excluded hook timeouts are listed in plan 3.3.
+  script_deadline_s: 2760          # hard kill (zip and COLLECT_READY are written first), from script start; pilot c used 2880
+  runtime_wall_cap_s: 3600         # allocation to deletion, enforced by the operator side timer (plan 3.5), not by the script
+  cu_cap_pilot_d: 2.0              # CU for the 3600 s wall cap at the plan rate of 2 CU/h (1.0 h x 2.0)
+  request_timeout_s: 240           # per request; also the in flight tail kept free before the deadline
+  setup_s: 180                     # engine prepare (measured 47 to 64 s, hook timeout 150 s) plus prompt fetch and replica/expkit import
+  teardown_s: 30                   # server terminate wait between models
+  engine_s: 150
+  min_left_to_start_model_s: 240
+  poll_s: 3
+  health_poll_s: 2
+  watchdog_poll_s: 5
+  require_gpu: true
+  models:
+    q7b:  {download_wait_s: 240, load_s: 300, gen_s: 900}     # unused while resume is complete
+    q14b: {download_wait_s: 240, load_s: 300, gen_s: 1500}    # unused while resume is complete
+    ge4b: {download_wait_s: 120, load_s: 240, gen_s: 1100}    # first model: carries the sm_75 JIT. 40 questions at up to the g12b rate (24.83 s) plus 10 percent. Download measured 60 s (pilot b), overlaps engine prepare
+    g12b: {download_wait_s: 60,  load_s: 150, gen_s: 360}     # 5 questions left at about 25 s each plus margin. Load measured 86 s; download measured 85 s, finishes during ge4b generation

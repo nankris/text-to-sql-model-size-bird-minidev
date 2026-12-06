@@ -1,0 +1,8 @@
+numpy
+PyYAML
+matplotlib
+huggingface-hub
+transformers
+func-timeout
+psycopg2-binary
+PyMySQL

@@ -1,0 +1,15 @@
+{
+ "experiment": "text-to-sql-size-ladder",
+ "kind": "pilot",
+ "platform": "colab",
+ "device": "cuda",
+ "deadline_s": 2880,
+ "approval": "APPROVED-BY-HARI: 2026-11-23 09:02 IST via CLI / CLI: \"go both\"",
+ "git_commit": "e3ed2bc1c817fb5fc9cab0a288f78f41e750e78a",
+ "git_dirty": false,
+ "config_sha256": "6e109654521c38065e57591112fce09ccbc39365cd3cc714459508acf2fb1c6a",
+ "plan_sha256": "f87aa6ff07d0c6be3c04b8a1c5c0c90c7b94afcf13fb79fe7f760ec8ea039dfb",
+ "batch_instruction": "engine b12648 prebuilt CUDA per Hari 2026-11-23 20:37-20:39 IST batch brief; see Deviation in 03-plan",
+ "script_sha256": "252e640108e589b040dc07f735ba912b9f41c25a8dd2f212ae039a504e482656",
+ "cell_chars": 9655
+}

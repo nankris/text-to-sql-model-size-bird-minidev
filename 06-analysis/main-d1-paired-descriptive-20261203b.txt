@@ -1,0 +1,8 @@
+Descriptive paired comparison, D1 n=100, one seed, bootstrap B=5000 over items (seed 0). Not a registered primary test; no size monotonicity claim.
+EX: q7b 7/100, q14b 12/100, ge4b 21/100, g12b 20/100
+q14b - q7b: diff +0.05 CI95 [+0.00,+0.10] discordant q14b only 6, q7b only 1
+g12b - q14b: diff +0.08 CI95 [+0.01,+0.15] discordant g12b only 11, q14b only 3
+g12b - q7b: diff +0.13 CI95 [+0.06,+0.20] discordant g12b only 14, q7b only 1
+g12b - ge4b: diff -0.01 CI95 [-0.09,+0.07] discordant g12b only 8, ge4b only 9
+ge4b - q7b: diff +0.14 CI95 [+0.06,+0.22] discordant ge4b only 16, q7b only 2
+ge4b - q14b: diff +0.09 CI95 [+0.02,+0.16] discordant ge4b only 11, q14b only 2
